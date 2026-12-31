@@ -1,0 +1,1330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="meta.title">Dudhai | Cattle and Buffalo Feed for Karnataka and Maharashtra</title>
+<meta name="description" data-i18n-attr="content:meta.desc" content="Balanced pellet feed for cows and buffaloes. 50kg bags and bulk loads for farmers, large farms and distributors in Karnataka and Maharashtra. Order on WhatsApp or by phone.">
+<meta name="theme-color" content="#182C1E">
+<script>
+/* Pick the language before first paint: saved choice, then the phone's language, then English */
+(function(){var l;try{l=localStorage.getItem('dudhai-lang')}catch(e){}
+if(!/^(en|mr|kn)$/.test(l||'')){l=(navigator.language||'en').slice(0,2);if(l!=='mr'&&l!=='kn')l='en'}
+document.documentElement.lang=l})();
+</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<style>
+/* ---------- Fonts: the Google Fonts families, served by jsDelivr.
+   A browser fetches a file only when the page uses it, so Marathi and
+   Kannada cost English readers nothing. ---------- */
+@font-face{font-family:"Fraunces";font-weight:100 900;font-display:swap;src:url("https://cdn.jsdelivr.net/npm/@fontsource-variable/fraunces@6.0.3/files/fraunces-latin-opsz-normal.woff2") format("woff2")}
+@font-face{font-family:"Plus Jakarta Sans";font-weight:200 800;font-display:swap;src:url("https://cdn.jsdelivr.net/npm/@fontsource-variable/plus-jakarta-sans@6.0.2/files/plus-jakarta-sans-latin-wght-normal.woff2") format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:100 800;font-display:swap;src:url("https://cdn.jsdelivr.net/npm/@fontsource-variable/jetbrains-mono@6.0.2/files/jetbrains-mono-latin-wght-normal.woff2") format("woff2")}
+@font-face{font-family:"Noto Sans Devanagari";font-weight:100 900;font-display:swap;src:url("https://cdn.jsdelivr.net/npm/@fontsource-variable/noto-sans-devanagari@6.0.1/files/noto-sans-devanagari-devanagari-wght-normal.woff2") format("woff2");unicode-range:U+900-97F,U+1CD0-1CF9,U+200B-200D,U+25CC,U+A830-A839,U+A8E0-A8FF}
+@font-face{font-family:"Noto Sans Kannada";font-weight:100 900;font-display:swap;src:url("https://cdn.jsdelivr.net/npm/@fontsource-variable/noto-sans-kannada@6.0.1/files/noto-sans-kannada-kannada-wght-normal.woff2") format("woff2");unicode-range:U+C80-CFF,U+200B-200D,U+25CC}
+
+/* ---------- Tokens ---------- */
+:root{
+  --green:#182C1E;  --cream:#EFE8D8;
+  --clover:#213B29; --jute:#E4DAC4;
+  --line:#32543B;   --line-warm:#C9BC9F;
+  --text:#F7F2E7;   --ink:#1C211A;
+  --muted:#B8C7B4;  --muted-warm:#4F574A;
+  --gold:#D98A1C;   --gold-hi:#EDA33C;
+  --wa:#25D366;     --wa-hi:#4FE386;
+
+  --latin:"Plus Jakarta Sans","Segoe UI",sans-serif;
+  --script:"";
+  --display:"Fraunces",Georgia,serif;
+  --body:var(--latin);
+  --mono:"JetBrains Mono",Consolas,monospace;
+  --h-weight:560; --h-track:-.025em; --h-lead:1.06; --lead:1.6;
+
+  --pad:clamp(1.25rem,4vw,4rem);
+  --section:clamp(4rem,8vw,7.5rem);
+  --lang-h:3rem; --bar-h:4rem;
+}
+/* Indic scripts: taller lines and no tightened tracking, so matras and ottus never clip */
+:root[lang=mr]{--body:"Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",Mangal,var(--latin);--display:var(--body);--mono:"JetBrains Mono","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",monospace;--h-weight:750;--h-track:0;--h-lead:1.3;--lead:1.75}
+:root[lang=kn]{--body:"Noto Sans Kannada","Nirmala UI","Kannada Sangam MN",Tunga,var(--latin);--display:var(--body);--mono:"JetBrains Mono","Noto Sans Kannada","Nirmala UI","Kannada Sangam MN",monospace;--h-weight:750;--h-track:0;--h-lead:1.34;--lead:1.75}
+
+/* ---------- Base ---------- */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--bar-h) + 1.25rem);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--green);color:var(--text);font:450 1.0625rem/var(--lead) var(--body);overflow-wrap:break-word}
+h1,h2,h3,p,dl,dd,ul,figure{margin:0}
+p{text-wrap:pretty}
+ul{padding:0;list-style:none}
+a{color:inherit;text-underline-offset:.25em}
+button,input{font:inherit;color:inherit}
+canvas,svg{display:block}
+h1,h2,h3{font-family:var(--display);font-weight:var(--h-weight);line-height:var(--h-lead);letter-spacing:var(--h-track);text-wrap:balance}
+h2{font-size:clamp(2rem,4.2vw,3.3rem)}
+h3{font-size:clamp(1.4rem,2vw,1.75rem)}
+:root:not([lang=en]) h2{font-size:clamp(1.75rem,3.4vw,2.7rem)}
+:root:not([lang=en]) h3{font-size:clamp(1.25rem,1.7vw,1.5rem)}
+:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+.warm :focus-visible{outline-color:var(--ink)}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.muted{color:var(--muted)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:1rem;top:-5rem;z-index:40;background:var(--gold);color:var(--green);padding:.8rem 1.1rem;font-weight:700}
+.skip:focus{top:1rem}
+.wrap{max-width:88rem;margin-inline:auto;padding-inline:var(--pad)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:3.5rem;padding:.6rem 1.4rem;border:2px solid transparent;border-radius:6px;font-weight:700;line-height:1.3;text-align:center;text-decoration:none;cursor:pointer;transition:background-color .15s,border-color .15s,color .15s}
+.btn svg{flex:none;width:1.45rem;height:1.45rem}
+.btn-wa{background:var(--wa);color:var(--green)} .btn-wa:hover{background:var(--wa-hi)}
+.btn-gold{background:var(--gold);color:var(--green)} .btn-gold:hover{background:var(--gold-hi)}
+.btn-line{border-color:var(--text)} .btn-line:hover{background:var(--text);color:var(--green)}
+
+/* ---------- Header: on mobile the language row scrolls away, the main row stays ---------- */
+.head{position:sticky;top:calc(var(--lang-h)*-1);z-index:30;background:var(--green);border-bottom:1px solid var(--line)}
+.lang{display:grid;grid-template-columns:repeat(3,1fr);height:var(--lang-h);background:var(--clover)}
+.lang button{min-height:3rem;padding:0 .9rem;border:0;background:none;color:var(--text);font-weight:650;line-height:1.3;cursor:pointer;transition:background-color .15s}
+.lang button+button{border-left:1px solid var(--line)}
+.lang button:hover{background:var(--line)}
+.lang button[aria-pressed=true]{background:var(--text);color:var(--green)}
+.lang :focus-visible{outline-offset:-5px;outline-color:var(--gold)}
+/* labels use the device's own fonts, so the webfont loads only when chosen */
+.lang [lang=en]{font-family:var(--latin)}
+.lang [lang=mr]{font-family:"Nirmala UI","Kohinoor Devanagari",Mangal,sans-serif}
+.lang [lang=kn]{font-family:"Nirmala UI","Kannada Sangam MN",Tunga,sans-serif}
+:root[lang=mr] .lang [lang=mr],:root[lang=kn] .lang [lang=kn]{font-family:var(--body)}
+.row{display:flex;align-items:center;gap:.6rem;min-height:var(--bar-h);padding-inline:var(--pad)}
+.brand{display:inline-flex;align-items:center;gap:.55rem;margin-right:auto;min-height:3rem;text-decoration:none;font:650 1.65rem/1 "Fraunces",Georgia,serif;letter-spacing:-.03em}
+.brand svg{width:1.6rem;height:2.1rem;color:var(--gold)}
+.row .btn{min-height:3rem;padding:.4rem 1rem;font-size:1rem}
+.menu{flex:none;display:grid;place-items:center;width:3rem;height:3rem;padding:0;border:2px solid var(--line);border-radius:6px;background:none;cursor:pointer}
+.menu span,.menu span::before{display:block;width:1.3rem;height:2.5px;background:var(--text);transition:transform .2s}
+.menu span::before{content:"";transform:translateY(7px)}
+.menu span{transform:translateY(-3.5px)}
+.menu[aria-expanded=true] span{transform:rotate(45deg)}
+.menu[aria-expanded=true] span::before{transform:rotate(-90deg)}
+.links a{display:flex;align-items:center;min-height:3rem;text-decoration:none;font-weight:600}
+.links a:hover{text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px}
+@media (max-width:71.99rem){
+  .row nav{position:absolute;inset:100% 0 auto}
+  .links{display:none;background:var(--clover);border-bottom:1px solid var(--line);padding:.25rem var(--pad) .75rem}
+  .links.open{display:block}
+  .links a{min-height:3.5rem;font-size:1.15rem}
+  .links li+li{border-top:1px solid var(--line)}
+}
+@media (max-width:23rem){.brand svg{display:none}.brand{font-size:1.45rem}.row .btn{padding-inline:.7rem;font-size:.94rem}}
+@media (min-width:72rem){
+  :root{--bar-h:5rem}
+  .head{top:0;display:grid;grid-template-columns:1fr auto auto;align-items:center;padding-inline:max(var(--pad),calc((100vw - 88rem)/2 + var(--pad)))}
+  .row{display:contents}
+  .menu{display:none}
+  .brand{order:1;min-height:var(--bar-h)}
+  .head{display:flex;gap:1.5rem}
+  .row nav{order:2}
+  .links{display:flex;gap:1.6rem}
+  .lang{order:3;display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;height:auto}
+  .row .btn{order:4}
+}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;isolation:isolate;overflow:hidden}
+.hero>canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.hero .wrap{display:grid;gap:2.75rem;padding-block:clamp(2.25rem,5vw,4.5rem) 6.5rem}
+h1{font-size:clamp(2.85rem,12.2vw,4.4rem);line-height:1;letter-spacing:-.035em}
+:root:not([lang=en]) h1{font-size:clamp(2.2rem,9.2vw,3.6rem);line-height:1.28;letter-spacing:0}
+.lede{max-width:35rem;margin-top:1.4rem;font-size:clamp(1.1rem,1.4vw,1.25rem);color:var(--text)}
+.actions{display:grid;gap:.8rem;margin-top:2rem}
+.actions .btn{min-height:3.75rem;font-size:1.12rem}
+.certs{margin-top:1.75rem;color:var(--muted);max-width:35rem}
+.certs strong{display:block;color:var(--text);font-weight:700}
+.hero .wrap>*{min-width:0}
+@media (min-width:36rem){.actions{display:flex;flex-wrap:wrap}}
+@media (min-width:62rem){
+  .hero .wrap{grid-template-columns:7fr 5fr;gap:clamp(2.5rem,5vw,5rem);align-items:center;padding-block:3.25rem 4rem}
+  .hero-copy{padding-bottom:4.5rem}
+  h1{font-size:clamp(4rem,5.9vw,6rem)}
+  :root:not([lang=en]) h1{font-size:clamp(2.9rem,4.1vw,4.2rem)}
+}
+
+/* ---------- Calculator ---------- */
+.calc{background:var(--clover);border:1px solid var(--line);border-top:6px solid var(--gold);border-radius:6px;padding:1.4rem clamp(1.1rem,2vw,1.6rem) 1.5rem;box-shadow:0 18px 40px -12px rgba(6,14,8,.8)}
+.calc h2,:root:not([lang=en]) .calc h2{font-size:clamp(1.5rem,2vw,1.8rem)}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;border:2px solid var(--muted);border-radius:6px;overflow:hidden}
+.seg label{position:relative;display:grid;cursor:pointer}
+.seg label+label{border-left:2px solid var(--muted)}
+.seg input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.seg span{display:grid;place-items:center;min-height:3rem;padding:.4rem .5rem;font-weight:700;line-height:1.3;text-align:center;transition:background-color .15s}
+.seg label:hover span{background:var(--line)}
+.seg input:checked+span{background:var(--text);color:var(--green)}
+.seg input:focus-visible+span{outline:3px solid var(--gold);outline-offset:-5px}
+.calc .seg{margin-top:1rem}
+.step{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-top:.9rem}
+.step>label{font-weight:600;line-height:1.35}
+.step>div{flex:none;display:grid;grid-template-columns:3rem 4.25rem 3rem;border:2px solid var(--muted);border-radius:6px;overflow:hidden}
+.step button{height:3rem;border:0;background:var(--line);font:700 1.6rem/1 var(--latin);cursor:pointer}
+.step button:hover{background:var(--text);color:var(--green)}
+.step input{width:100%;height:3rem;border:0;border-radius:0;background:var(--green);text-align:center;font:700 1.3rem/1 var(--mono);appearance:textfield;-moz-appearance:textfield}
+.step input::-webkit-inner-spin-button,.step input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.step :focus-visible{outline-color:var(--gold);outline-offset:-4px}
+@media (max-width:23rem){.step{gap:.6rem}.step>div{grid-template-columns:3rem 3.1rem 3rem}}
+.out{margin-top:1.1rem;padding-top:1rem;border-top:1px solid var(--line)}
+.big{display:flex;flex-wrap:wrap;align-items:baseline;gap:.1rem .7rem;font-weight:700;font-size:1.15rem}
+.big b{font:700 clamp(3.2rem,6vw,4.2rem)/1 var(--mono);letter-spacing:-.06em;color:var(--gold)}
+.sacks{display:flex;align-items:flex-end;gap:.3rem;height:2.4rem;margin-top:.6rem;color:var(--gold)}
+.sacks svg{width:1.6rem;height:2.2rem;overflow:visible}
+.sacks span{align-self:center;margin-left:.3rem;font:700 1.1rem/1 var(--mono)}
+.out dl{margin-top:.8rem}
+.out dl div{display:flex;justify-content:space-between;gap:1rem;padding:.4rem 0;border-top:1px solid var(--line)}
+.out dd{font-weight:700;text-align:right}
+.out .note{margin-top:.5rem;font-size:.94rem;line-height:1.5;color:var(--muted)}
+.calc .btn{width:100%;margin-top:1rem}
+
+@media (prefers-reduced-motion:no-preference){
+  .in{animation:up .7s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*85ms)}
+  @keyframes up{from{opacity:0;transform:translateY(18px)}}
+}
+
+/* ---------- Metrics strip ---------- */
+.strip{position:relative;background:var(--gold);color:var(--green)}
+.strip dl{display:grid;grid-template-columns:1fr 1fr;padding-block:.6rem}
+.strip dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end;padding:.95rem 0}
+.strip dl div:nth-child(even){padding-left:1.1rem;border-left:2px solid var(--green)}
+.strip dt{font:600 .98rem/1.4 var(--mono)}
+:root:not([lang=en]) .strip dt{line-height:1.6}
+.strip dd{font:800 clamp(1.4rem,2.5vw,2.15rem)/1.3 var(--mono);letter-spacing:-.05em}
+:root:not([lang=en]) .strip dd{letter-spacing:-.02em}
+@media (min-width:62rem){.strip dl{grid-template-columns:repeat(4,1fr)}.strip dl div+div{padding-left:1.6rem;border-left:2px solid var(--green)}.strip dl div{padding-right:1rem}}
+
+/* ---------- Capabilities ---------- */
+.caps{padding-block:var(--section)}
+.caps h2{max-width:20ch;margin-bottom:clamp(2rem,4vw,3.25rem)}
+:root:not([lang=en]) .caps h2{max-width:26ch}
+.grid{display:grid;gap:1.25rem}
+.grid>*{min-width:0}
+.card{background:var(--clover);border:1px solid var(--line);border-radius:6px;padding:clamp(1.35rem,2.4vw,2.1rem)}
+.card h3+p{margin-top:.8rem;color:var(--muted);max-width:38rem}
+.feature{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.feature>div:first-child{position:relative;flex:1 1 13rem;min-height:13rem;background:#5b4426}
+.feature canvas{position:absolute;inset:0;width:100%;height:100%}
+.feature>div:last-child{padding:clamp(1.35rem,2.8vw,2.5rem)}
+.feature h3{font-size:clamp(1.75rem,3vw,2.6rem)!important}
+.feeds{margin-top:1.4rem}
+.feeds li{display:grid;grid-template-columns:1fr auto;align-items:center;gap:0 1.25rem;padding:.85rem 0;border-top:1px solid var(--line)}
+.feeds strong{font-weight:700;font-size:1.08rem;line-height:1.4}
+.feeds li>span{grid-column:1;color:var(--muted);line-height:1.5}
+.feeds b{grid-column:2;grid-row:1/3;text-align:right;font:700 1.75rem/1.1 var(--mono);letter-spacing:-.05em;color:var(--gold)}
+.feeds b small{display:block;margin-top:.2rem;font:600 .85rem/1.4 var(--body);letter-spacing:0;color:var(--muted)}
+.bone{display:grid;gap:.5rem;margin-top:.4rem;padding-top:1.1rem;border-top:1px solid var(--line)}
+.bone div{display:grid;grid-template-columns:7rem 1fr;align-items:center;gap:.75rem}
+.bone i{display:flex;align-items:center;gap:.6rem;font-style:normal;font-weight:600}
+.bone i::before{content:"";height:.85rem;width:calc(var(--v)*68%);background:var(--gold)}
+.bone+p{margin-top:.8rem;color:var(--muted)}
+.batch{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.2rem 1rem;margin-top:1.4rem;padding-bottom:.6rem;border-bottom:2px solid var(--text)}
+.test{padding:.9rem 0}
+.test+.test{border-top:1px solid var(--line)}
+.test dt{font-weight:600}
+.test dd:not(.bar){display:flex;align-items:baseline;justify-content:space-between;gap:1rem}
+.test b{font:700 2.1rem/1.2 var(--mono);letter-spacing:-.05em}
+.test b small{margin-left:.15em;font-size:1rem;letter-spacing:0}
+.test dd span{font:500 .95rem/1.4 var(--mono);color:var(--muted)}
+.bar{position:relative;height:.8rem;margin-top:.45rem;background:var(--line)}
+.bar::before{content:"";position:absolute;inset:0 auto 0 0;width:var(--v);background:var(--text)}
+.bar::after{content:"";position:absolute;left:80%;top:-.35rem;bottom:-.35rem;width:4px;background:var(--gold)}
+.go{display:inline-flex;align-items:center;min-height:3rem;margin-top:.9rem;font-weight:700;text-decoration-color:var(--gold);text-decoration-thickness:3px}
+.go:hover{color:var(--gold-hi)}
+.haul{display:grid;gap:1.5rem}
+.haul svg{width:100%;height:auto}
+.packs{display:grid;gap:0 1.5rem;margin-top:1rem}
+.packs div{padding:.8rem 0;border-top:1px solid var(--line)}
+.packs dt{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 .75rem;font-weight:700}
+.packs dt b{color:var(--gold-hi);font-weight:700}
+.packs dd{color:var(--muted);line-height:1.5}
+@media (min-width:40rem){.packs{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:62rem){
+  .grid{grid-template-columns:7fr 5fr;grid-template-rows:auto auto}
+  .feature{grid-row:1/3}
+  .haul{grid-column:1/-1;grid-template-columns:4fr 7fr;gap:3.5rem;align-items:end}
+  .haul>div:first-child{align-self:center}
+}
+
+/* ---------- Warm band: table and FAQ ---------- */
+.warm{background:var(--cream);color:var(--ink);padding-block:var(--section)}
+.warm .wrap{display:grid;gap:clamp(3.25rem,6vw,5rem)}
+.warm .wrap>*{min-width:0}
+.warm h2{font-size:clamp(1.9rem,3.2vw,2.7rem)}
+:root:not([lang=en]) .warm h2{font-size:clamp(1.65rem,2.6vw,2.2rem)}
+table{width:100%;margin-top:1.9rem;border-collapse:collapse;text-align:left}
+th,td{padding:1rem .95rem;vertical-align:top;border-bottom:1px solid var(--line-warm);line-height:1.5}
+thead th{font-weight:750;font-size:1.05rem;line-height:1.35;vertical-align:bottom;border-bottom:3px solid var(--ink)}
+tbody th{padding-left:0;font-weight:700}
+tbody th small{display:block;font-weight:500;font-size:.92rem;color:var(--muted-warm)}
+td.num{font-size:1.4rem;font-weight:700;letter-spacing:-.04em;line-height:1.3}
+.pick{background:var(--jute)}
+thead .pick{box-shadow:inset 0 6px var(--gold);padding-top:1.3rem}
+.warm .foot-note{margin-top:1.1rem;color:var(--muted-warm)}
+@media (max-width:43.99rem){
+  table,tbody{display:block}
+  thead{display:block;position:sticky;top:var(--bar-h);z-index:2;background:var(--cream)}
+  tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+  thead tr>:first-child{display:none}
+  thead th{display:flex;align-items:flex-end;font-size:.95rem}
+  tbody th{grid-column:1/-1;padding:1rem 0 .35rem;border:0}
+  tbody th small{display:inline;margin-left:.3rem}
+  th,td{padding:.7rem .55rem}
+  td{font-size:.95rem}
+}
+.qa{margin-top:1.9rem;border-top:3px solid var(--ink)}
+details{border-bottom:1px solid var(--line-warm)}
+summary{display:flex;align-items:center;justify-content:space-between;gap:1.25rem;min-height:3.9rem;padding:.8rem 0;cursor:pointer;list-style:none;font-weight:700;font-size:1.08rem;line-height:1.45}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:1.15rem;height:1.15rem;background:linear-gradient(var(--ink),var(--ink)) center/100% 3px no-repeat,linear-gradient(var(--ink),var(--ink)) center/3px 100% no-repeat;transition:background-size .2s}
+details[open] summary::after{background-size:100% 3px,3px 0}
+summary:hover{text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:.25em}
+details p{padding:0 2rem 1.3rem 0}
+@media (min-width:75rem){.warm .wrap{grid-template-columns:7fr 5fr}}
+
+/* ---------- Footer: 1 column on phones, 2 on tablets, 3 + form, then 4 ---------- */
+footer{padding-block:var(--section) 2rem}
+.foot-head{display:grid;gap:.9rem 3rem;margin-bottom:clamp(2.25rem,4vw,3.5rem)}
+.foot-head p{max-width:34rem;font-size:1.1rem}
+.foot{display:grid;gap:2.75rem clamp(2rem,3.2vw,3.25rem);align-items:start}
+.foot>*{min-width:0}
+.foot h3,:root:not([lang=en]) .foot h3{font-size:1.25rem}
+.foot-brand .brand{min-height:0;margin-bottom:1rem;font-size:1.9rem}
+.foot p{color:var(--muted)}
+.foot dl{margin-top:1.1rem}
+.foot dt{font-weight:700}
+.foot dd{color:var(--muted)}
+.foot dd+dt{margin-top:.9rem}
+.foot address{font-style:normal;white-space:pre-line}
+.foot ul{margin-top:.5rem}
+.foot li a,.foot dd a{display:inline-flex;align-items:center;min-height:3rem;color:var(--text);text-decoration:none;overflow-wrap:anywhere}
+.foot dd a{min-height:2.75rem}
+.foot dd a.num{font-size:1.15rem;font-weight:700}
+.foot li a:hover,.foot dd a:hover{text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px}
+.foot-btns{display:grid;gap:.7rem;margin-top:1.25rem}
+@media (min-width:40rem){.foot{grid-template-columns:1fr 1fr}.foot-form{grid-column:1/-1}}
+@media (min-width:62rem){.foot-head{grid-template-columns:7fr 5fr;align-items:end}.foot{grid-template-columns:4fr 3fr 4fr}}
+@media (min-width:80rem){.foot{grid-template-columns:2.5fr 2.1fr 2.7fr 4fr}.foot-form{grid-column:auto}}
+.foot-form{container-type:inline-size}
+.form{background:var(--clover);border:1px solid var(--line);border-top:6px solid var(--gold);border-radius:6px;padding:clamp(1.35rem,2.6vw,2.25rem)}
+.fields{display:grid;gap:1.15rem;margin-top:1.3rem}
+.field>label,.field>legend{display:block;padding:0;margin-bottom:.4rem;font-weight:700}
+.field>input{width:100%;min-height:3.5rem;padding:.6rem .95rem;background:var(--green);border:2px solid var(--muted);border-radius:6px;font-size:1.1rem}
+.field>input::placeholder{color:var(--muted);opacity:1}
+.field>input[aria-invalid=true]{border-color:var(--gold)}
+.hint{margin-top:.35rem;font-size:.96rem;color:var(--muted)}
+.err{display:none;margin-top:.35rem;font-weight:700;color:var(--gold-hi)}
+.err.on{display:block}
+.form .seg span{min-height:3.5rem;font-size:1rem}
+@media (max-width:23rem){.form .seg span{padding-inline:.15rem;font-size:.9rem}}
+@container (min-width:32rem){.fields{grid-template-columns:1fr 1fr}.wide{grid-column:1/-1}}
+.form .btn{width:100%;margin-top:1.4rem;font-size:1.12rem;min-height:3.75rem}
+.status{margin-top:1rem;font-weight:700}
+.status:empty{display:none}
+.base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 2rem;margin-top:3.5rem;padding-top:1.4rem;border-top:1px solid var(--line);color:var(--muted)}
+
+/* ---------- Mobile contact bar: phones only (under 768px) ---------- */
+.dock{display:none}
+@media (max-width:767.98px){
+  .dock{position:fixed;inset:auto 0 0;z-index:25;display:grid;grid-template-columns:1fr 1fr;gap:.6rem;padding:.55rem .8rem calc(.55rem + env(safe-area-inset-bottom));background:var(--green);border-top:1px solid var(--line)}
+  .dock .btn{min-height:3rem;padding:.3rem .6rem}
+  .btn-cream{background:var(--text);color:var(--green)}
+  /* step aside while someone is typing, so the bar never sits on the keyboard */
+  body:has(input:not([type=radio]):focus) .dock{display:none}
+  footer{padding-bottom:calc(6rem + env(safe-area-inset-bottom))}
+}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="emblem" viewBox="0 0 31 40">
+    <path fill="currentColor" d="M15.5 0C19.5 8 31 15.5 31 25.5a15.5 14.5 0 0 1-31 0C0 15.5 11.5 8 15.5 0Z"/>
+    <g fill="#182C1E"><path d="M14.8 17h1.4v23h-1.4z"/><path d="M15.5 9.500c2.2 2.3 2.2 5 0 7.3-2.2-2.3-2.2-5 0-7.300Z"/>
+      <path id="k" d="M16.3 22.300c.2-3.2 2.3-5.2 5.8-5.5 0 3.4-2.3 5.5-5.8 5.500Z"/><use href="#k" y="6.2"/><use href="#k" y="12.4"/>
+      <g transform="matrix(-1 0 0 1 31 0)"><use href="#k"/><use href="#k" y="6.2"/><use href="#k" y="12.4"/></g></g>
+  </symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M12 2a10 10 0 0 0-8.6 15.100L2 22l5-1.300A10 10 0 1 0 12 2ZM7 9h10v2H7Zm0 4h7v2H7Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M12 1.500a8 8 0 0 0-8 8c0 5.5 8 13 8 13s8-7.5 8-13a8 8 0 0 0-8-8Zm0 5a3 3 0 1 1 0 6 3 3 0 0 1 0-6Z"/></symbol>
+  <symbol id="i-call" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 2.5 3.4 4.100C2.6 4.5 2.2 5.4 2.4 6.3 3.9 14 10 20.1 17.7 21.600c.9.2 1.8-.2 2.2-1l1.6-3.200c.4-.8.1-1.7-.6-2.200l-3.7-2.300c-.7-.4-1.6-.3-2.1.3l-1.5 1.600a13 13 0 0 1-4.4-4.400l1.6-1.500c.6-.5.7-1.4.3-2.100L8.8 3.100c-.5-.7-1.4-1-2.2-.6Z"/></symbol>
+</svg>
+
+<header class="head" id="head">
+  <div class="lang" role="group" aria-label="Language / भाषा / ಭಾಷೆ">
+    <button type="button" lang="en" data-lang="en" aria-pressed="true">English</button>
+    <button type="button" lang="mr" data-lang="mr" aria-pressed="false">मराठी</button>
+    <button type="button" lang="kn" data-lang="kn" aria-pressed="false">ಕನ್ನಡ</button>
+  </div>
+  <div class="row">
+    <a class="brand" href="#main"><svg aria-hidden="true"><use href="#emblem"/></svg>Dudhai</a>
+    <nav data-i18n-attr="aria-label:nav.menu" aria-label="Menu">
+      <ul class="links" id="links">
+        <li><a href="#feed" data-i18n="nav.feed">Feed</a></li>
+        <li><a href="#quality" data-i18n="nav.quality">Quality</a></li>
+        <li><a href="#bulk" data-i18n="nav.bulk">Bulk Supply</a></li>
+        <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-gold" href="#inquiry" data-i18n="nav.cta">Order / Quote</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="links" data-i18n-attr="aria-label:nav.menu" aria-label="Menu"><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <canvas data-pellets="16" data-seed="7" data-heap aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="hero-copy">
+      <h1 class="in" style="--i:0" data-i18n="hero.h1">Higher Milk Yield Starts at the Grain.</h1>
+      <p class="lede in" style="--i:1" data-i18n="hero.sub">The same balanced pellet in every bag. Your animals stay healthy and digest it well, and your fat and SNF stay steady at the collection centre.</p>
+      <div class="actions in" style="--i:2" id="hero-actions">
+        <a class="btn btn-wa" data-wa href="#inquiry"><svg aria-hidden="true"><use href="#i-chat"/></svg><span data-i18n="cta.wa">Order on WhatsApp</span></a>
+        <a class="btn btn-line" data-tel="phoneFarmer" href="#inquiry"><svg aria-hidden="true"><use href="#i-call"/></svg><span data-i18n="cta.call">Call Dispatch Desk</span></a>
+      </div>
+      <p class="certs in" style="--i:3"><strong data-i18n="hero.cert">ISO 22000 &amp; BIS Type-1 Certified</strong> <span data-i18n="hero.pack">50kg moisture-proof HDPE bags &amp; bulk dispatch</span></p>
+    </div>
+
+    <form class="calc in" id="calc" style="--i:4" aria-labelledby="calc-t">
+      <h2 id="calc-t" data-i18n="calc.title">How many bags a day?</h2>
+      <fieldset><legend class="vh" data-i18n="calc.animal">Animal</legend><div class="seg">
+        <label><input type="radio" name="animal" value="cow" checked><span data-i18n="calc.cow">Cows</span></label>
+        <label><input type="radio" name="animal" value="buffalo"><span data-i18n="calc.buffalo">Buffaloes</span></label></div>
+      </fieldset>
+      <div class="step"><label for="count" data-i18n="calc.count">Animals in milk</label>
+        <div><button type="button" data-step="count:-1" data-i18n-attr="aria-label:calc.countLess" aria-label="Fewer animals">&minus;</button><input id="count" type="number" inputmode="numeric" min="1" max="2000" value="20"><button type="button" data-step="count:1" data-i18n-attr="aria-label:calc.countMore" aria-label="More animals">+</button></div></div>
+      <div class="step"><label for="milk" data-i18n="calc.milk">Milk per animal, litres a day</label>
+        <div><button type="button" data-step="milk:-1" data-i18n-attr="aria-label:calc.milkLess" aria-label="Less milk">&minus;</button><input id="milk" type="number" inputmode="numeric" min="1" max="30" value="12"><button type="button" data-step="milk:1" data-i18n-attr="aria-label:calc.milkMore" aria-label="More milk">+</button></div></div>
+      <div class="out">
+        <p class="big"><b id="o-bags">2.7</b> <span data-i18n="calc.unit">bags a day (50kg)</span></p>
+        <div class="sacks" id="o-sacks" aria-hidden="true"></div>
+        <dl>
+          <div><dt data-i18n="calc.per">Per animal, per day</dt><dd class="num" id="o-kg">6.8 kg</dd></div>
+          <div><dt data-i18n="calc.month">For one month</dt><dd class="num" id="o-month"></dd></div>
+        </dl>
+        <p class="note" id="o-note"></p>
+        <p class="vh" role="status" id="o-live"></p>
+      </div>
+      <button class="btn btn-gold" type="submit" data-i18n="calc.use">Get a quote for this</button>
+    </form>
+  </div>
+</section>
+
+<!-- ================= METRICS ================= -->
+<section class="strip" aria-label="Dudhai">
+  <dl class="wrap">
+    <div><dt data-i18n="met.l1">plant capacity</dt><dd data-i18n="met.v1">120 MT/day</dd></div>
+    <div><dt data-i18n="met.l2">moisture, lab tested</dt><dd>&lt;11%</dd></div>
+    <div><dt data-i18n="met.l3">dairy farms supplied</dt><dd>1,400+</dd></div>
+    <div><dt data-i18n="met.l4">distributor depots</dt><dd>48+</dd></div>
+  </dl>
+</section>
+
+<!-- ================= CAPABILITIES ================= -->
+<section class="caps wrap">
+  <h2 data-i18n="cap.h2">Made right, tested, and sent on time.</h2>
+  <div class="grid">
+    <article class="card feature" id="feed">
+      <div><canvas data-pellets="36" data-seed="21" role="img" data-i18n-attr="aria-label:feed.img" aria-label="Close view of cattle feed pellets"></canvas></div>
+      <div>
+        <h3 data-i18n="feed.h">Precision Cattle &amp; Buffalo Feed</h3>
+        <p class="muted" style="margin-top:.8rem" data-i18n="feed.p">Bypass protein is digested after the rumen, so more of it goes into milk. It is pressed into every pellet, so animals cannot pick what they like and leave the rest.</p>
+        <ul class="feeds">
+          <li><strong data-i18n="feed.n1">18% Bypass Protein Pellets</strong><span data-i18n="feed.d1">For animals giving under 10 litres a day</span><b>18%<small data-i18n="feed.protein">protein</small></b></li>
+          <li><strong data-i18n="feed.n2">Dudhai High-Yield Pellet</strong><span data-i18n="feed.d2">For animals giving 10 litres a day or more</span><b>22%<small data-i18n="feed.protein">protein</small></b></li>
+          <li><strong data-i18n="feed.n3">Dudhai Transition Mix</strong><span data-i18n="feed.d3">Three weeks before and after calving</span><b>20%<small data-i18n="feed.protein">protein</small></b></li>
+        </ul>
+        <div class="bone">
+          <div><span data-i18n="feed.ca">Calcium</span><i class="num" style="--v:1">1.0%</i></div>
+          <div><span data-i18n="feed.ph">Phosphorus</span><i class="num" style="--v:.5">0.5%</i></div>
+        </div>
+        <p data-i18n="feed.bone">Balanced 2:1 in the High-Yield Pellet, so animals in milk keep their bones strong.</p>
+      </div>
+    </article>
+
+    <article class="card" id="quality">
+      <h3 data-i18n="lab.h">In-House Lab &amp; Aflatoxin Testing</h3>
+      <p data-i18n="lab.p">Aflatoxin is a mould poison. It harms animals and passes into milk. No batch leaves the plant until both tests pass.</p>
+      <p class="batch"><span data-i18n="lab.ex">Example batch</span><span class="num">DH-HY-2612-047</span></p>
+      <dl>
+        <div class="test"><dt data-i18n="lab.afla">Aflatoxin B1</dt><dd><b>6<small>ppb</small></b><span data-i18n="lab.lim1">limit 20 ppb</span></dd><dd class="bar" style="--v:24%" aria-hidden="true"></dd></div>
+        <div class="test"><dt data-i18n="lab.moist">Moisture</dt><dd><b>10.2<small>%</small></b><span data-i18n="lab.lim2">limit 11%</span></dd><dd class="bar" style="--v:74.2%" aria-hidden="true"></dd></div>
+      </dl>
+    </article>
+
+    <article class="card">
+      <h3 data-i18n="cus.h">Custom Herd Formulations</h3>
+      <p data-i18n="cus.p">Have 100 or more animals? Send us your fodder details and milk slips. We make a feed to match, and you can try it on one group for 21 days first.</p>
+      <a class="go" href="#inquiry" data-role="owner" data-i18n="cus.a">Ask for a custom feed</a>
+    </article>
+
+    <article class="card haul" id="bulk">
+      <div>
+        <h3 data-i18n="blk.h">50kg Bag &amp; Bulk Silo Dispatch</h3>
+        <p data-i18n="blk.p">Distributors across Karnataka and Maharashtra get their load on the day we promise. By the bag, pallet or tanker, whatever suits you.</p>
+        <a class="go" href="#inquiry" data-role="dist" data-i18n="blk.a">Become a distributor</a>
+      </div>
+      <div>
+        <svg viewBox="0 0 700 220" role="img" data-i18n-attr="aria-label:blk.img" aria-label="Drawing of a 50kg bag, a one-tonne pallet and a bulk feed tanker">
+          <g fill="#182C1E" stroke="#F7F2E7" stroke-width="2" stroke-linejoin="round">
+            <path fill="#D98A1C" stroke="#182C1E" d="M10 163q17 3 34 0l2 5q4 24 0 46-19 4-38 0-4-22 0-46z"/><path d="M12 170h30" stroke="#182C1E" stroke-dasharray="4 3"/>
+            <g id="lay" fill="#D98A1C" stroke="#182C1E"><rect x="96" y="193" width="42" height="12" rx="5"/><rect x="138" y="193" width="42" height="12" rx="5"/></g>
+            <use href="#lay" y="-12"/><use href="#lay" y="-24"/><use href="#lay" y="-36"/><use href="#lay" y="-48"/>
+            <path fill="#F7F2E7" stroke="none" d="M93 206h90v4H93zM97 210h12v5H97zM132 210h12v5h-12zM167 210h12v5h-12z"/>
+            <path d="M348 34h328q12 0 12 12v82l-27 48h-34l-27-48-27 48h-34l-27-48-27 48h-34l-27-48-27 48h-34l-27-48V46q0-12 12-12z"/>
+            <path fill="none" d="M424 34v94M512 34v94M600 34v94M336 128h352"/>
+            <path d="M362 26h32v8h-32zM450 26h32v8h-32zM538 26h32v8h-32zM626 26h32v8h-32z"/>
+            <path d="M232 188v-62q0-6 4-12l18-34q4-8 12-8h50v116z"/><path fill="#32543B" d="M246 122l16-32q2-4 7-4h22v36z"/><path fill="none" d="M298 86v96M298 134h-10"/>
+            <g fill="#F7F2E7" stroke="none"><path d="M322 176h368v8H322zM228 184h94v8h-94z"/><path d="M0 214h700v3H0z"/></g>
+            <g fill="#182C1E" stroke-width="5"><circle cx="266" cy="196" r="16"/><circle cx="352" cy="196" r="16"/><circle cx="572" cy="196" r="16"/><circle cx="616" cy="196" r="16"/><circle cx="660" cy="196" r="16"/></g>
+          </g>
+        </svg>
+        <dl class="packs">
+          <div><dt><span data-i18n="blk.n1">Stitched bag</span> <b class="num">50 kg</b></dt><dd data-i18n="blk.d1">Moisture-proof HDPE with a batch tag</dd></div>
+          <div><dt><span data-i18n="blk.n2">Pallet</span> <b class="num" data-i18n="blk.v2">1 MT</b></dt><dd data-i18n="blk.d2">20 bags, wrapped</dd></div>
+          <div><dt><span data-i18n="blk.n3">Bulk tanker</span> <b class="num" data-i18n="blk.v3">10–16 MT</b></dt><dd data-i18n="blk.d3">Filled straight into your silo</dd></div>
+        </dl>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ================= COMPARISON + FAQ ================= -->
+<section class="warm">
+  <div class="wrap">
+    <div>
+      <h2 id="cmp" data-i18n="cmp.h">Mash or pellet? See the difference.</h2>
+      <table role="table" aria-labelledby="cmp">
+        <thead role="rowgroup"><tr role="row">
+          <th role="columnheader" scope="col"><span class="vh" data-i18n="cmp.measure">Detail</span></th>
+          <th role="columnheader" scope="col" data-i18n="cmp.mash">Standard Mash</th>
+          <th role="columnheader" scope="col" class="pick" data-i18n="feed.n2">Dudhai High-Yield Pellet</th>
+          <th role="columnheader" scope="col" data-i18n="feed.n3">Dudhai Transition Mix</th></tr></thead>
+        <tbody role="rowgroup">
+          <tr role="row"><th role="rowheader" scope="row"><span class="num">CP%</span> <small data-i18n="cmp.cp">protein, at least</small></th><td role="cell" class="num">18%</td><td role="cell" class="num pick">22%</td><td role="cell" class="num">20%</td></tr>
+          <tr role="row"><th role="rowheader" scope="row"><span class="num">TDN%</span> <small data-i18n="cmp.tdn">digestible nutrients, at least</small></th><td role="cell" class="num">62%</td><td role="cell" class="num pick">72%</td><td role="cell" class="num">70%</td></tr>
+          <tr role="row"><th role="rowheader" scope="row" data-i18n="cmp.intake">Daily intake</th><td role="cell" data-i18n="cmp.i1">4 to 6 kg per animal</td><td role="cell" class="pick" data-i18n="cmp.i2">2 kg, plus 400 g per litre of milk (buffalo: 500 g)</td><td role="cell" data-i18n="cmp.i3">2 to 3 kg before calving, then increase with milk</td></tr>
+          <tr role="row"><th role="rowheader" scope="row" data-i18n="cmp.best">Best for</th><td role="cell" data-i18n="cmp.b1">Low-milk and dry animals</td><td role="cell" class="pick" data-i18n="cmp.b2">10 litres a day or more</td><td role="cell" data-i18n="cmp.b3">21 days before to 21 days after calving</td></tr>
+        </tbody>
+      </table>
+      <p class="foot-note" data-i18n="cmp.note">Change to a new feed slowly, over 7 to 10 days. Always keep clean water available.</p>
+    </div>
+    <div id="faq">
+      <h2 data-i18n="faq.h">What farmers and distributors ask us</h2>
+      <div class="qa">
+        <details name="faq" open><summary data-i18n="faq.q1">What is the smallest order?</summary><p data-i18n="faq.a1">1 MT from the plant, which is 20 bags. If you need fewer bags, buy from your nearest depot. Tanker loads start at 10 MT.</p></details>
+        <details name="faq"><summary data-i18n="faq.q2">Can I try a sample bag first?</summary><p data-i18n="faq.a2">Yes. Ask for a 5 kg sample on WhatsApp. The lab report for that batch comes with it.</p></details>
+        <details name="faq"><summary data-i18n="faq.q3">How long does the feed keep?</summary><p data-i18n="faq.a3">From the date on the bag, pellets keep for 90 days and mash for 60. Stack bags on wooden planks, away from walls and damp. If you see mould, do not feed it.</p></details>
+        <details name="faq"><summary data-i18n="faq.q4">Who pays for transport?</summary><p data-i18n="faq.a4">The price is from the plant gate. Send your own vehicle, or we arrange a truck and tell you the freight before loading.</p></details>
+        <details name="faq"><summary data-i18n="faq.q5">Do distributors get credit?</summary><p data-i18n="faq.a5">The first two orders are paid in advance. After that, approved distributors can get 15 days of credit.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot-head"><h2 data-i18n="foot.h">Talk to us and ask for a price.</h2><p data-i18n="foot.p">Call, send a WhatsApp message, or fill in the form. Do whatever is easiest for you.</p></div>
+    <div class="foot">
+      <div class="foot-brand">
+        <a class="brand" href="#main"><svg aria-hidden="true"><use href="#emblem"/></svg>Dudhai</a>
+        <p data-i18n="foot.brand">Cattle and buffalo feed, made at our plant in Lingnur, Gadhinglaj taluka.</p>
+        <dl>
+          <dt data-i18n="foot.belt">Service districts</dt><dd data-i18n="foot.districts">Kolhapur and Belgaum</dd>
+          <dt data-i18n="foot.plant">Plant address</dt><dd><address data-i18n="foot.addr">Lingnur, Tal. Gadhinglaj
+Dist. Kolhapur</address></dd>
+        </dl>
+      </div>
+
+      <nav aria-labelledby="ql"><h3 id="ql" data-i18n="foot.links">Quick Links</h3><ul>
+        <li><a href="#feed" data-i18n="foot.l1">Feed Formulations</a></li>
+        <li><a href="#quality" data-i18n="foot.l2">Quality Lab</a></li>
+        <li><a href="#bulk" data-i18n="nav.bulk">Bulk Supply</a></li>
+        <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+        <li><a href="#feed" id="brochure" data-i18n="foot.brochure">Product Brochure (PDF)</a></li></ul></nav>
+
+      <div>
+        <h3 data-i18n="foot.contact">Direct Contact</h3>
+        <dl>
+          <dt data-i18n="foot.deskF">Farmer &amp; Sample Desk</dt><dd><a class="num" data-tel="phoneFarmer" href="#inquiry"></a></dd>
+          <dt data-i18n="foot.deskB">Bulk / Distributor Desk</dt><dd><a class="num" data-tel="phoneBulk" href="#inquiry"></a></dd>
+          <dt data-i18n="foot.email">Email</dt><dd><a id="mail" href="#inquiry"></a></dd>
+          <dt data-i18n="foot.time">Dispatch hours</dt><dd data-i18n="foot.hours">Mon–Sat: 7:00 AM – 7:00 PM</dd>
+        </dl>
+        <div class="foot-btns">
+          <a class="btn btn-wa" data-wa href="#inquiry"><svg aria-hidden="true"><use href="#i-chat"/></svg><span data-i18n="foot.wa">WhatsApp us</span></a>
+          <a class="btn btn-line" id="maps" target="_blank" rel="noopener" href="#inquiry"><svg aria-hidden="true"><use href="#i-pin"/></svg><span data-i18n="foot.maps">Get Directions</span></a>
+        </div>
+      </div>
+
+      <div class="foot-form">
+      <form class="form" id="inquiry" novalidate aria-labelledby="form-t">
+        <h3 id="form-t" data-i18n="form.h">Quick Inquiry</h3>
+        <div class="fields">
+          <div class="field"><label for="f-name" data-i18n="form.name">Name</label><input id="f-name" name="name" autocomplete="name" required aria-describedby="e-name" data-i18n-attr="placeholder:form.namePh" placeholder="Your full name"><p class="err" id="e-name" data-i18n="form.nameErr">Enter your name.</p></div>
+          <div class="field"><label for="f-phone" data-i18n="form.phone">Mobile Number</label><input class="num" id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="e-phone" data-i18n-attr="placeholder:form.phonePh" placeholder="10-digit number"><p class="err" id="e-phone" data-i18n="form.phoneErr">Enter a correct 10-digit mobile number.</p></div>
+          <fieldset class="field wide"><legend data-i18n="form.role">Role</legend><div class="seg">
+            <label><input type="radio" name="role" value="farmer" checked><span data-i18n="form.farmer">Farmer</span></label>
+            <label><input type="radio" name="role" value="owner"><span data-i18n="form.owner">Farm Owner</span></label>
+            <label><input type="radio" name="role" value="dist"><span data-i18n="form.dist">Distributor</span></label></div></fieldset>
+          <div class="field wide"><label for="f-mt" data-i18n="form.mt">Monthly Requirement (MT)</label><input class="num" id="f-mt" name="mt" type="number" inputmode="decimal" min="0.1" step="any" required aria-describedby="h-mt e-mt" data-i18n-attr="placeholder:form.mtPh" placeholder="For example, 5"><p class="hint" id="h-mt" data-i18n="form.mtHint">1 MT is 20 bags of 50kg</p><p class="err" id="e-mt" data-i18n="form.mtErr">Enter how many MT you need, for example 5.</p></div>
+        </div>
+        <button class="btn btn-wa" type="submit" id="f-send"><svg aria-hidden="true"><use href="#i-chat"/></svg><span data-i18n="form.send">Send on WhatsApp</span></button>
+        <p class="status" role="status" id="f-status"></p>
+      </form>
+      </div>
+    </div>
+    <div class="base"><span>&copy; <span id="yr">2026</span> Dudhai</span><span data-i18n="hero.cert">ISO 22000 &amp; BIS Type-1 Certified</span></div>
+  </div>
+</footer>
+
+<div class="dock">
+  <a class="btn btn-cream" data-tel="phoneFarmer" href="#inquiry"><svg aria-hidden="true"><use href="#i-call"/></svg><span data-i18n="dock.call">Call Now</span></a>
+  <a class="btn btn-wa" data-wa href="#inquiry"><svg aria-hidden="true"><use href="#i-chat"/></svg><span data-i18n="dock.wa">WhatsApp</span></a>
+</div>
+
+<script>
+/* =====================================================================
+   SWAP CONTACT DETAILS HERE. Every link and button reads from this block.
+   Address, districts and hours are words, so they are translated:
+   change 'foot.addr', 'foot.brand', 'foot.districts' and 'foot.hours'
+   in each language below.
+   ===================================================================== */
+const CONFIG = {
+  phoneFarmer: '+91 95959 69532',            // Farmer & Sample Desk, and every "Call" button
+  phoneBulk:   '+91 95959 69532',            // Bulk / Distributor Desk
+  whatsapp:    '+91 95959 69532',            // every WhatsApp button and the inquiry form
+  email:       'dispatch-dudhai@gmail.com',
+  maps:        'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent('Lingnur, Gadhinglaj, Kolhapur, Maharashtra'),
+  brochure:    '',                           // link to your own PDF. Empty = the page makes a one-page PDF itself
+  formEndpoint: ''                           // optional URL that accepts a JSON POST. Empty = form goes by WhatsApp
+};
+
+/* =====================================================================
+   TRANSLATIONS: every language has the same keys. {x} is filled in by code.
+   ===================================================================== */
+const translations = {
+  en: {
+    'meta.title': 'Dudhai | Cattle and Buffalo Feed for Karnataka and Maharashtra',
+    'meta.desc': 'Balanced pellet feed for cows and buffaloes. 50kg bags and bulk loads for farmers, large farms and distributors in Karnataka and Maharashtra. Order on WhatsApp or by phone.',
+    'skip': 'Skip to content',
+    'nav.menu': 'Menu',
+    'nav.feed': 'Feed',
+    'nav.quality': 'Quality',
+    'nav.bulk': 'Bulk Supply',
+    'nav.faq': 'FAQ',
+    'nav.cta': 'Order / Quote',
+    'cta.wa': 'Order on WhatsApp',
+    'cta.call': 'Call Dispatch Desk',
+    'dock.call': 'Call Now',
+    'dock.wa': 'WhatsApp',
+
+    'hero.h1': 'Higher Milk Yield Starts at the Grain.',
+    'hero.sub': 'The same balanced pellet in every bag. Your animals stay healthy and digest it well, and your fat and SNF stay steady at the collection centre.',
+    'hero.cert': 'ISO 22000 & BIS Type-1 Certified',
+    'hero.pack': '50kg moisture-proof HDPE bags & bulk dispatch',
+
+    'calc.title': 'How many bags a day?',
+    'calc.animal': 'Animal',
+    'calc.cow': 'Cows',
+    'calc.buffalo': 'Buffaloes',
+    'calc.count': 'Animals in milk',
+    'calc.countLess': 'Fewer animals',
+    'calc.countMore': 'More animals',
+    'calc.milk': 'Milk per animal, litres a day',
+    'calc.milkLess': 'Less milk',
+    'calc.milkMore': 'More milk',
+    'calc.unit': 'bags a day (50kg)',
+    'calc.per': 'Per animal, per day',
+    'calc.month': 'For one month',
+    'calc.monthVal': '{b} bags, {t} MT',
+    'calc.note': 'An estimate. Feed it along with green and dry fodder.',
+    'calc.split': 'Give this in three or more feeds a day, so digestion stays healthy.',
+    'calc.use': 'Get a quote for this',
+
+    'met.v1': '120 MT/day',
+    'met.l1': 'plant capacity',
+    'met.l2': 'moisture, lab tested',
+    'met.l3': 'dairy farms supplied',
+    'met.l4': 'distributor depots',
+
+    'cap.h2': 'Made right, tested, and sent on time.',
+    'feed.img': 'Close view of cattle feed pellets',
+    'feed.h': 'Precision Cattle & Buffalo Feed',
+    'feed.p': 'Bypass protein is digested after the rumen, so more of it goes into milk. It is pressed into every pellet, so animals cannot pick what they like and leave the rest.',
+    'feed.protein': 'protein',
+    'feed.n1': '18% Bypass Protein Pellets',
+    'feed.d1': 'For animals giving under 10 litres a day',
+    'feed.n2': 'Dudhai High-Yield Pellet',
+    'feed.d2': 'For animals giving 10 litres a day or more',
+    'feed.n3': 'Dudhai Transition Mix',
+    'feed.d3': 'Three weeks before and after calving',
+    'feed.ca': 'Calcium',
+    'feed.ph': 'Phosphorus',
+    'feed.bone': 'Balanced 2:1 in the High-Yield Pellet, so animals in milk keep their bones strong.',
+
+    'lab.h': 'In-House Lab & Aflatoxin Testing',
+    'lab.p': 'Aflatoxin is a mould poison. It harms animals and passes into milk. No batch leaves the plant until both tests pass.',
+    'lab.ex': 'Example batch',
+    'lab.afla': 'Aflatoxin B1',
+    'lab.moist': 'Moisture',
+    'lab.lim1': 'limit 20 ppb',
+    'lab.lim2': 'limit 11%',
+
+    'cus.h': 'Custom Herd Formulations',
+    'cus.p': 'Have 100 or more animals? Send us your fodder details and milk slips. We make a feed to match, and you can try it on one group for 21 days first.',
+    'cus.a': 'Ask for a custom feed',
+
+    'blk.h': '50kg Bag & Bulk Silo Dispatch',
+    'blk.p': 'Distributors across Karnataka and Maharashtra get their load on the day we promise. By the bag, pallet or tanker, whatever suits you.',
+    'blk.a': 'Become a distributor',
+    'blk.img': 'Drawing of a 50kg bag, a one-tonne pallet and a bulk feed tanker',
+    'blk.n1': 'Stitched bag',
+    'blk.d1': 'Moisture-proof HDPE with a batch tag',
+    'blk.n2': 'Pallet',
+    'blk.v2': '1 MT',
+    'blk.d2': '20 bags, wrapped',
+    'blk.n3': 'Bulk tanker',
+    'blk.v3': '10–16 MT',
+    'blk.d3': 'Filled straight into your silo',
+
+    'cmp.h': 'Mash or pellet? See the difference.',
+    'cmp.measure': 'Detail',
+    'cmp.mash': 'Standard Mash',
+    'cmp.cp': 'protein, at least',
+    'cmp.tdn': 'digestible nutrients, at least',
+    'cmp.intake': 'Daily intake',
+    'cmp.i1': '4 to 6 kg per animal',
+    'cmp.i2': '2 kg, plus 400 g per litre of milk (buffalo: 500 g)',
+    'cmp.i3': '2 to 3 kg before calving, then increase with milk',
+    'cmp.best': 'Best for',
+    'cmp.b1': 'Low-milk and dry animals',
+    'cmp.b2': '10 litres a day or more',
+    'cmp.b3': '21 days before to 21 days after calving',
+    'cmp.note': 'Change to a new feed slowly, over 7 to 10 days. Always keep clean water available.',
+
+    'faq.h': 'What farmers and distributors ask us',
+    'faq.q1': 'What is the smallest order?',
+    'faq.a1': '1 MT from the plant, which is 20 bags. If you need fewer bags, buy from your nearest depot. Tanker loads start at 10 MT.',
+    'faq.q2': 'Can I try a sample bag first?',
+    'faq.a2': 'Yes. Ask for a 5 kg sample on WhatsApp. The lab report for that batch comes with it.',
+    'faq.q3': 'How long does the feed keep?',
+    'faq.a3': 'From the date on the bag, pellets keep for 90 days and mash for 60. Stack bags on wooden planks, away from walls and damp. If you see mould, do not feed it.',
+    'faq.q4': 'Who pays for transport?',
+    'faq.a4': 'The price is from the plant gate. Send your own vehicle, or we arrange a truck and tell you the freight before loading.',
+    'faq.q5': 'Do distributors get credit?',
+    'faq.a5': 'The first two orders are paid in advance. After that, approved distributors can get 15 days of credit.',
+
+    'foot.h': 'Talk to us and ask for a price.',
+    'foot.p': 'Call, send a WhatsApp message, or fill in the form. Do whatever is easiest for you.',
+    'foot.brand': 'Cattle and buffalo feed, made at our plant in Lingnur, Gadhinglaj taluka.',
+    'foot.belt': 'Service districts',
+    'foot.districts': 'Kolhapur and Belgaum',
+    'foot.plant': 'Plant address',
+    'foot.addr': 'Lingnur, Tal. Gadhinglaj\nDist. Kolhapur',
+    'foot.links': 'Quick Links',
+    'foot.l1': 'Feed Formulations',
+    'foot.l2': 'Quality Lab',
+    'foot.brochure': 'Product Brochure (PDF)',
+    'foot.contact': 'Direct Contact',
+    'foot.deskF': 'Farmer & Sample Desk',
+    'foot.deskB': 'Bulk / Distributor Desk',
+    'foot.email': 'Email',
+    'foot.time': 'Dispatch hours',
+    'foot.hours': 'Mon–Sat: 7:00 AM – 7:00 PM',
+    'foot.wa': 'WhatsApp us',
+    'foot.maps': 'Get Directions',
+
+    'form.h': 'Quick Inquiry',
+    'form.name': 'Name',
+    'form.namePh': 'Your full name',
+    'form.nameErr': 'Enter your name.',
+    'form.phone': 'Mobile Number',
+    'form.phonePh': '10-digit number',
+    'form.phoneErr': 'Enter a correct 10-digit mobile number.',
+    'form.role': 'Role',
+    'form.farmer': 'Farmer',
+    'form.owner': 'Farm Owner',
+    'form.dist': 'Distributor',
+    'form.mt': 'Monthly Requirement (MT)',
+    'form.mtPh': 'For example, 5',
+    'form.mtHint': '1 MT is 20 bags of 50kg',
+    'form.mtErr': 'Enter how many MT you need, for example 5.',
+    'form.send': 'Send on WhatsApp',
+    'form.sendWeb': 'Send inquiry',
+    'form.opened': 'WhatsApp is open. Press send there to reach us.',
+    'form.sent': 'Inquiry sent. We will call you on {p}.',
+    'form.fail': 'The inquiry was not sent. Try again, or call {p}.',
+    'form.noNumber': 'Nothing was sent. This page has no WhatsApp number yet.',
+
+    'msg.hello': 'Hello Dudhai, I want to order feed. Please tell me the price.',
+    'msg.form': 'Hello Dudhai, I want a feed quote.\nName: {name}\nMobile: {phone}\nRole: {role}\nMonthly requirement: {mt} MT'
+  },
+
+  mr: {
+    'meta.title': 'Dudhai | गाई-म्हशींसाठी पशुखाद्य, महाराष्ट्र आणि कर्नाटक',
+    'meta.desc': 'गाई-म्हशींसाठी संतुलित पेलेट खाद्य. महाराष्ट्र आणि कर्नाटकातील शेतकरी, मोठे गोठे आणि वितरकांसाठी 50kg पोती आणि बल्क पुरवठा. WhatsApp किंवा फोनवर ऑर्डर करा.',
+    'skip': 'थेट माहितीकडे जा',
+    'nav.menu': 'मेनू',
+    'nav.feed': 'खाद्य',
+    'nav.quality': 'गुणवत्ता',
+    'nav.bulk': 'घाऊक पुरवठा',
+    'nav.faq': 'नेहमीचे प्रश्न',
+    'nav.cta': 'ऑर्डर / भाव',
+    'cta.wa': 'WhatsApp वर ऑर्डर करा',
+    'cta.call': 'डिस्पॅचला फोन करा',
+    'dock.call': 'आता फोन करा',
+    'dock.wa': 'WhatsApp',
+
+    'hero.h1': 'जास्त दुधाची सुरुवात चांगल्या खाद्यापासून.',
+    'hero.sub': 'प्रत्येक पोत्यात तेच संतुलित पेलेट खाद्य. जनावरं निरोगी राहतात, खाद्य नीट पचतं आणि डेअरीवर फॅट व SNF स्थिर राहतो.',
+    'hero.cert': 'ISO 22000 आणि BIS Type-1 प्रमाणित',
+    'hero.pack': 'ओल न लागणारी 50kg HDPE पोती आणि बल्क पुरवठा',
+
+    'calc.title': 'रोज किती पोती लागतील?',
+    'calc.animal': 'जनावर',
+    'calc.cow': 'गाई',
+    'calc.buffalo': 'म्हशी',
+    'calc.count': 'दूध देणारी जनावरं',
+    'calc.countLess': 'जनावरं कमी करा',
+    'calc.countMore': 'जनावरं वाढवा',
+    'calc.milk': 'एका जनावराचं रोजचं दूध (लिटर)',
+    'calc.milkLess': 'दूध कमी करा',
+    'calc.milkMore': 'दूध वाढवा',
+    'calc.unit': 'पोती रोज (50kg)',
+    'calc.per': 'एका जनावराला रोज',
+    'calc.month': 'एका महिन्याला',
+    'calc.monthVal': '{b} पोती, {t} टन',
+    'calc.note': 'हा अंदाज आहे. हिरव्या आणि सुक्या चाऱ्यासोबत द्या.',
+    'calc.split': 'पचन नीट राहावं म्हणून हे दिवसातून तीन किंवा जास्त वेळा विभागून द्या.',
+    'calc.use': 'याचा भाव विचारा',
+
+    'met.v1': '120 टन/दिवस',
+    'met.l1': 'प्लांटची क्षमता',
+    'met.l2': 'ओलावा, लॅबमध्ये तपासलेला',
+    'met.l3': 'गोठ्यांना पुरवठा',
+    'met.l4': 'वितरक डेपो',
+
+    'cap.h2': 'नीट बनवलेलं, तपासलेलं आणि वेळेवर पोहोचणारं खाद्य.',
+    'feed.img': 'पशुखाद्याच्या पेलेटचा जवळून फोटो',
+    'feed.h': 'गाई-म्हशींसाठी अचूक संतुलित खाद्य',
+    'feed.p': 'बायपास प्रोटीन पहिल्या पोटात न पचता पुढे आतड्यात पचतं, त्यामुळे त्याचा जास्त फायदा दुधाला होतो. ते प्रत्येक पेलेटमध्ये असतं, म्हणून जनावरं आवडीचं खाऊन बाकीचं सोडत नाहीत.',
+    'feed.protein': 'प्रोटीन',
+    'feed.n1': '18% बायपास प्रोटीन पेलेट',
+    'feed.d1': 'रोज 10 लिटरपेक्षा कमी दूध देणाऱ्या जनावरांसाठी',
+    'feed.n2': 'Dudhai हाय-यील्ड पेलेट',
+    'feed.d2': 'रोज 10 लिटर किंवा जास्त दूध देणाऱ्या जनावरांसाठी',
+    'feed.n3': 'Dudhai ट्रान्झिशन मिक्स',
+    'feed.d3': 'विण्याआधी तीन आठवडे आणि नंतर तीन आठवडे',
+    'feed.ca': 'कॅल्शियम',
+    'feed.ph': 'फॉस्फरस',
+    'feed.bone': 'हाय-यील्ड पेलेटमध्ये हे 2:1 प्रमाणात असतं, म्हणून दूध देतानाही जनावरांची हाडं मजबूत राहतात.',
+
+    'lab.h': 'स्वतःची लॅब आणि अफ्लाटॉक्सिन तपासणी',
+    'lab.p': 'अफ्लाटॉक्सिन हे बुरशीचं विष आहे. ते जनावरांना त्रास देतं आणि दुधातही उतरतं. दोन्ही तपासण्या पास झाल्याशिवाय एकही बॅच बाहेर जात नाही.',
+    'lab.ex': 'उदाहरण बॅच',
+    'lab.afla': 'अफ्लाटॉक्सिन B1',
+    'lab.moist': 'ओलावा',
+    'lab.lim1': 'मर्यादा 20 ppb',
+    'lab.lim2': 'मर्यादा 11%',
+
+    'cus.h': 'मोठ्या गोठ्यांसाठी खास खाद्य',
+    'cus.p': '100 किंवा जास्त जनावरं आहेत? तुमच्या चाऱ्याची माहिती आणि दुधाच्या पावत्या पाठवा. त्यानुसार आम्ही खाद्य बनवतो. आधी एका गटाला 21 दिवस देऊन बघा.',
+    'cus.a': 'खास खाद्यासाठी विचारा',
+
+    'blk.h': '50kg पोती आणि बल्क सायलो पुरवठा',
+    'blk.p': 'महाराष्ट्र आणि कर्नाटकातील वितरकांना ठरलेल्या दिवशी माल मिळतो. पोती, पॅलेट किंवा टँकर, जसं हवं तसं.',
+    'blk.a': 'वितरक व्हा',
+    'blk.img': '50kg पोतं, एक टनाचं पॅलेट आणि बल्क टँकरचं चित्र',
+    'blk.n1': 'शिवलेलं पोतं',
+    'blk.d1': 'ओल न लागणारं HDPE, बॅच टॅगसह',
+    'blk.n2': 'पॅलेट',
+    'blk.v2': '1 टन',
+    'blk.d2': '20 पोती, गुंडाळून बांधलेली',
+    'blk.n3': 'बल्क टँकर',
+    'blk.v3': '10–16 टन',
+    'blk.d3': 'थेट तुमच्या सायलोमध्ये भरून देतो',
+
+    'cmp.h': 'मॅश की पेलेट? फरक बघा.',
+    'cmp.measure': 'तपशील',
+    'cmp.mash': 'साधं मॅश खाद्य',
+    'cmp.cp': 'प्रोटीन, कमीत कमी',
+    'cmp.tdn': 'पचणारे पोषक घटक, कमीत कमी',
+    'cmp.intake': 'रोज किती द्यायचं',
+    'cmp.i1': 'एका जनावराला 4 ते 6 kg',
+    'cmp.i2': '2 kg, आणि दर लिटर दुधामागे 400 g (म्हशीला 500 g)',
+    'cmp.i3': 'विण्याआधी 2 ते 3 kg, नंतर दुधाप्रमाणे वाढवा',
+    'cmp.best': 'कोणासाठी चांगलं',
+    'cmp.b1': 'कमी दूध देणारी आणि आटलेली जनावरं',
+    'cmp.b2': 'रोज 10 लिटर किंवा जास्त दूध',
+    'cmp.b3': 'विण्याआधी 21 दिवस ते नंतर 21 दिवस',
+    'cmp.note': 'नवीन खाद्य हळूहळू, 7 ते 10 दिवसांत सुरू करा. स्वच्छ पाणी नेहमी ठेवा.',
+
+    'faq.h': 'शेतकरी आणि वितरक काय विचारतात',
+    'faq.q1': 'कमीत कमी किती माल घ्यावा लागतो?',
+    'faq.a1': 'प्लांटमधून 1 टन, म्हणजे 20 पोती. कमी पोती हवी असतील तर जवळच्या डेपोतून घ्या. टँकरसाठी कमीत कमी 10 टन.',
+    'faq.q2': 'आधी नमुना मिळेल का?',
+    'faq.a2': 'हो. WhatsApp वर 5 kg नमुना मागवा. सोबत त्या बॅचचा लॅब रिपोर्टही मिळतो.',
+    'faq.q3': 'खाद्य किती दिवस टिकतं?',
+    'faq.a3': 'पोत्यावरच्या तारखेपासून पेलेट 90 दिवस आणि मॅश 60 दिवस टिकतं. पोती लाकडी फळ्यांवर, भिंतीपासून आणि ओलीपासून दूर ठेवा. बुरशी दिसली तर ते खाद्य देऊ नका.',
+    'faq.q4': 'वाहतुकीचा खर्च कोणाचा?',
+    'faq.a4': 'भाव प्लांटच्या गेटवरचा असतो. तुमची गाडी पाठवा, किंवा आम्ही ट्रक ठरवतो आणि माल भरण्याआधीच भाडं सांगतो.',
+    'faq.q5': 'वितरकांना उधारी मिळते का?',
+    'faq.a5': 'पहिल्या दोन ऑर्डरचे पैसे आधी द्यावे लागतात. त्यानंतर मंजूर झालेल्या वितरकांना 15 दिवसांची उधारी मिळू शकते.',
+
+    'foot.h': 'आमच्याशी बोला, भाव विचारा.',
+    'foot.p': 'फोन करा, WhatsApp करा किंवा फॉर्म भरा. तुम्हाला सोपं वाटेल ते करा.',
+    'foot.brand': 'गडहिंग्लज तालुक्यातील लिंगनूरच्या आमच्या प्लांटमध्ये बनणारं गाई-म्हशींचं खाद्य.',
+    'foot.belt': 'पुरवठ्याचे जिल्हे',
+    'foot.districts': 'कोल्हापूर आणि बेळगाव',
+    'foot.plant': 'प्लांटचा पत्ता',
+    'foot.addr': 'लिंगनूर, ता. गडहिंग्लज\nजि. कोल्हापूर',
+    'foot.links': 'इतर माहिती',
+    'foot.l1': 'खाद्याचे प्रकार',
+    'foot.l2': 'गुणवत्ता लॅब',
+    'foot.brochure': 'माहितीपत्रक (PDF, इंग्रजी)',
+    'foot.contact': 'थेट संपर्क',
+    'foot.deskF': 'शेतकरी आणि नमुन्यासाठी',
+    'foot.deskB': 'घाऊक माल आणि वितरकांसाठी',
+    'foot.email': 'ईमेल',
+    'foot.time': 'डिस्पॅचची वेळ',
+    'foot.hours': 'सोम–शनि: सकाळी 7:00 ते संध्याकाळी 7:00',
+    'foot.wa': 'WhatsApp करा',
+    'foot.maps': 'रस्ता बघा',
+
+    'form.h': 'लगेच चौकशी करा',
+    'form.name': 'नाव',
+    'form.namePh': 'तुमचं पूर्ण नाव',
+    'form.nameErr': 'तुमचं नाव लिहा.',
+    'form.phone': 'मोबाईल नंबर',
+    'form.phonePh': '10 अंकी नंबर',
+    'form.phoneErr': 'बरोबर 10 अंकी मोबाईल नंबर लिहा.',
+    'form.role': 'तुम्ही कोण आहात?',
+    'form.farmer': 'शेतकरी',
+    'form.owner': 'गोठा मालक',
+    'form.dist': 'वितरक',
+    'form.mt': 'महिन्याला किती टन हवं?',
+    'form.mtPh': 'उदा. 5',
+    'form.mtHint': '1 टन म्हणजे 50kg ची 20 पोती',
+    'form.mtErr': 'किती टन हवं ते लिहा, उदा. 5.',
+    'form.send': 'WhatsApp वर पाठवा',
+    'form.sendWeb': 'माहिती पाठवा',
+    'form.opened': 'WhatsApp उघडलं आहे. तिथे सेंड दाबा.',
+    'form.sent': 'माहिती मिळाली. आम्ही {p} वर फोन करू.',
+    'form.fail': 'माहिती पाठवता आली नाही. पुन्हा प्रयत्न करा किंवा {p} वर फोन करा.',
+    'form.noNumber': 'काहीही पाठवलं नाही. या पेजवर अजून WhatsApp नंबर टाकलेला नाही.',
+
+    'msg.hello': 'नमस्कार Dudhai, मला पशुखाद्य हवं आहे. कृपया भाव सांगा.',
+    'msg.form': 'नमस्कार Dudhai, मला पशुखाद्याचा भाव हवा आहे.\nनाव: {name}\nमोबाईल: {phone}\nमी: {role}\nमहिन्याची गरज: {mt} टन'
+  },
+
+  kn: {
+    'meta.title': 'Dudhai | ಹಸು ಮತ್ತು ಎಮ್ಮೆಗಳ ಪಶು ಆಹಾರ, ಕರ್ನಾಟಕ ಮತ್ತು ಮಹಾರಾಷ್ಟ್ರ',
+    'meta.desc': 'ಹಸು ಮತ್ತು ಎಮ್ಮೆಗಳಿಗೆ ಸಮತೋಲಿತ ಪೆಲೆಟ್ ಆಹಾರ. ಕರ್ನಾಟಕ ಮತ್ತು ಮಹಾರಾಷ್ಟ್ರದ ರೈತರು, ದೊಡ್ಡ ಫಾರ್ಮ್‌ಗಳು ಮತ್ತು ವಿತರಕರಿಗೆ 50kg ಚೀಲ ಮತ್ತು ಬಲ್ಕ್ ಪೂರೈಕೆ. WhatsApp ಅಥವಾ ಫೋನ್‌ನಲ್ಲಿ ಆರ್ಡರ್ ಮಾಡಿ.',
+    'skip': 'ನೇರವಾಗಿ ಮಾಹಿತಿಗೆ ಹೋಗಿ',
+    'nav.menu': 'ಮೆನು',
+    'nav.feed': 'ಪಶು ಆಹಾರ',
+    'nav.quality': 'ಗುಣಮಟ್ಟ',
+    'nav.bulk': 'ಸಗಟು ಪೂರೈಕೆ',
+    'nav.faq': 'ಪ್ರಶ್ನೆಗಳು',
+    'nav.cta': 'ಆರ್ಡರ್ / ದರ',
+    'cta.wa': 'WhatsApp ನಲ್ಲಿ ಆರ್ಡರ್ ಮಾಡಿ',
+    'cta.call': 'ಡಿಸ್ಪ್ಯಾಚ್‌ಗೆ ಕರೆ ಮಾಡಿ',
+    'dock.call': 'ಈಗ ಕರೆ ಮಾಡಿ',
+    'dock.wa': 'WhatsApp',
+
+    'hero.h1': 'ಹೆಚ್ಚು ಹಾಲು ಶುರುವಾಗುವುದು ಒಳ್ಳೆಯ ಆಹಾರದಿಂದ.',
+    'hero.sub': 'ಪ್ರತಿ ಚೀಲದಲ್ಲೂ ಅದೇ ಸಮತೋಲಿತ ಪೆಲೆಟ್ ಆಹಾರ. ರಾಸುಗಳು ಆರೋಗ್ಯವಾಗಿರುತ್ತವೆ, ಆಹಾರ ಚೆನ್ನಾಗಿ ಜೀರ್ಣವಾಗುತ್ತದೆ, ಡೈರಿಯಲ್ಲಿ ಫ್ಯಾಟ್ ಮತ್ತು SNF ಸ್ಥಿರವಾಗಿರುತ್ತದೆ.',
+    'hero.cert': 'ISO 22000 ಮತ್ತು BIS Type-1 ಪ್ರಮಾಣಿತ',
+    'hero.pack': 'ತೇವ ತಾಗದ 50kg HDPE ಚೀಲಗಳು ಮತ್ತು ಬಲ್ಕ್ ಪೂರೈಕೆ',
+
+    'calc.title': 'ದಿನಕ್ಕೆ ಎಷ್ಟು ಚೀಲ ಬೇಕು?',
+    'calc.animal': 'ರಾಸು',
+    'calc.cow': 'ಹಸು',
+    'calc.buffalo': 'ಎಮ್ಮೆ',
+    'calc.count': 'ಹಾಲು ಕೊಡುವ ರಾಸುಗಳು',
+    'calc.countLess': 'ರಾಸುಗಳನ್ನು ಕಡಿಮೆ ಮಾಡಿ',
+    'calc.countMore': 'ರಾಸುಗಳನ್ನು ಹೆಚ್ಚಿಸಿ',
+    'calc.milk': 'ಒಂದು ರಾಸಿನ ದಿನದ ಹಾಲು (ಲೀಟರ್)',
+    'calc.milkLess': 'ಹಾಲು ಕಡಿಮೆ ಮಾಡಿ',
+    'calc.milkMore': 'ಹಾಲು ಹೆಚ್ಚಿಸಿ',
+    'calc.unit': 'ಚೀಲ ದಿನಕ್ಕೆ (50kg)',
+    'calc.per': 'ಒಂದು ರಾಸಿಗೆ ದಿನಕ್ಕೆ',
+    'calc.month': 'ಒಂದು ತಿಂಗಳಿಗೆ',
+    'calc.monthVal': '{b} ಚೀಲ, {t} ಟನ್',
+    'calc.note': 'ಇದು ಅಂದಾಜು. ಹಸಿ ಮತ್ತು ಒಣ ಮೇವಿನ ಜೊತೆ ಕೊಡಿ.',
+    'calc.split': 'ಜೀರ್ಣ ಚೆನ್ನಾಗಿ ಆಗಲು ಇದನ್ನು ದಿನಕ್ಕೆ ಮೂರು ಅಥವಾ ಹೆಚ್ಚು ಬಾರಿ ಹಂಚಿ ಕೊಡಿ.',
+    'calc.use': 'ಇದರ ದರ ಕೇಳಿ',
+
+    'met.v1': '120 ಟನ್/ದಿನ',
+    'met.l1': 'ಘಟಕದ ಸಾಮರ್ಥ್ಯ',
+    'met.l2': 'ತೇವಾಂಶ, ಲ್ಯಾಬ್‌ನಲ್ಲಿ ಪರೀಕ್ಷಿಸಿದ್ದು',
+    'met.l3': 'ಡೈರಿ ಫಾರ್ಮ್‌ಗಳಿಗೆ ಪೂರೈಕೆ',
+    'met.l4': 'ವಿತರಕರ ಡಿಪೋಗಳು',
+
+    'cap.h2': 'ಸರಿಯಾಗಿ ತಯಾರಿಸಿ, ಪರೀಕ್ಷಿಸಿ, ಸಮಯಕ್ಕೆ ಕಳುಹಿಸುತ್ತೇವೆ.',
+    'feed.img': 'ಪಶು ಆಹಾರದ ಪೆಲೆಟ್‌ಗಳ ಹತ್ತಿರದ ಚಿತ್ರ',
+    'feed.h': 'ಹಸು ಮತ್ತು ಎಮ್ಮೆಗಳಿಗೆ ಸರಿಯಾದ ಸಮತೋಲನದ ಆಹಾರ',
+    'feed.p': 'ಬೈಪಾಸ್ ಪ್ರೋಟೀನ್ ಮೊದಲ ಹೊಟ್ಟೆಯನ್ನು ದಾಟಿ ಕರುಳಿನಲ್ಲಿ ಜೀರ್ಣವಾಗುತ್ತದೆ. ಹಾಗಾಗಿ ಅದರ ಹೆಚ್ಚು ಲಾಭ ಹಾಲಿಗೆ ಸಿಗುತ್ತದೆ. ಅದು ಪ್ರತಿ ಪೆಲೆಟ್‌ನಲ್ಲೂ ಇರುವುದರಿಂದ ರಾಸುಗಳು ಇಷ್ಟವಾದದ್ದನ್ನು ಮಾತ್ರ ತಿಂದು ಉಳಿದದ್ದನ್ನು ಬಿಡುವುದಿಲ್ಲ.',
+    'feed.protein': 'ಪ್ರೋಟೀನ್',
+    'feed.n1': '18% ಬೈಪಾಸ್ ಪ್ರೋಟೀನ್ ಪೆಲೆಟ್',
+    'feed.d1': 'ದಿನಕ್ಕೆ 10 ಲೀಟರ್‌ಗಿಂತ ಕಡಿಮೆ ಹಾಲು ಕೊಡುವ ರಾಸುಗಳಿಗೆ',
+    'feed.n2': 'Dudhai ಹೈ-ಯೀಲ್ಡ್ ಪೆಲೆಟ್',
+    'feed.d2': 'ದಿನಕ್ಕೆ 10 ಲೀಟರ್ ಅಥವಾ ಹೆಚ್ಚು ಹಾಲು ಕೊಡುವ ರಾಸುಗಳಿಗೆ',
+    'feed.n3': 'Dudhai ಟ್ರಾನ್ಸಿಷನ್ ಮಿಕ್ಸ್',
+    'feed.d3': 'ಕರು ಹಾಕುವ ಮೊದಲು ಮೂರು ವಾರ, ನಂತರ ಮೂರು ವಾರ',
+    'feed.ca': 'ಕ್ಯಾಲ್ಸಿಯಂ',
+    'feed.ph': 'ರಂಜಕ',
+    'feed.bone': 'ಹೈ-ಯೀಲ್ಡ್ ಪೆಲೆಟ್‌ನಲ್ಲಿ ಇದು 2:1 ಪ್ರಮಾಣದಲ್ಲಿದೆ. ಹಾಲು ಕೊಡುವಾಗಲೂ ರಾಸುಗಳ ಮೂಳೆ ಗಟ್ಟಿಯಾಗಿರುತ್ತದೆ.',
+
+    'lab.h': 'ನಮ್ಮದೇ ಲ್ಯಾಬ್ ಮತ್ತು ಅಫ್ಲಾಟಾಕ್ಸಿನ್ ಪರೀಕ್ಷೆ',
+    'lab.p': 'ಅಫ್ಲಾಟಾಕ್ಸಿನ್ ಎಂದರೆ ಬೂಷ್ಟಿನ ವಿಷ. ಇದು ರಾಸುಗಳಿಗೆ ಹಾನಿ ಮಾಡುತ್ತದೆ, ಹಾಲಿಗೂ ಸೇರುತ್ತದೆ. ಎರಡೂ ಪರೀಕ್ಷೆ ಪಾಸಾಗದೆ ಯಾವ ಬ್ಯಾಚ್ ಕೂಡ ಹೊರಗೆ ಹೋಗುವುದಿಲ್ಲ.',
+    'lab.ex': 'ಉದಾಹರಣೆ ಬ್ಯಾಚ್',
+    'lab.afla': 'ಅಫ್ಲಾಟಾಕ್ಸಿನ್ B1',
+    'lab.moist': 'ತೇವಾಂಶ',
+    'lab.lim1': 'ಮಿತಿ 20 ppb',
+    'lab.lim2': 'ಮಿತಿ 11%',
+
+    'cus.h': 'ದೊಡ್ಡ ಫಾರ್ಮ್‌ಗಳಿಗೆ ವಿಶೇಷ ಆಹಾರ',
+    'cus.p': '100 ಅಥವಾ ಹೆಚ್ಚು ರಾಸುಗಳಿವೆಯೇ? ನಿಮ್ಮ ಮೇವಿನ ವಿವರ ಮತ್ತು ಹಾಲಿನ ಚೀಟಿ ಕಳುಹಿಸಿ. ಅದಕ್ಕೆ ತಕ್ಕ ಆಹಾರ ತಯಾರಿಸುತ್ತೇವೆ. ಮೊದಲು ಒಂದು ಗುಂಪಿಗೆ 21 ದಿನ ಕೊಟ್ಟು ನೋಡಿ.',
+    'cus.a': 'ವಿಶೇಷ ಆಹಾರಕ್ಕಾಗಿ ಕೇಳಿ',
+
+    'blk.h': '50kg ಚೀಲ ಮತ್ತು ಬಲ್ಕ್ ಸೈಲೋ ಪೂರೈಕೆ',
+    'blk.p': 'ಕರ್ನಾಟಕ ಮತ್ತು ಮಹಾರಾಷ್ಟ್ರದ ವಿತರಕರಿಗೆ ಹೇಳಿದ ದಿನವೇ ಮಾಲು ತಲುಪುತ್ತದೆ. ಚೀಲ, ಪ್ಯಾಲೆಟ್ ಅಥವಾ ಟ್ಯಾಂಕರ್, ನಿಮಗೆ ಬೇಕಾದಂತೆ.',
+    'blk.a': 'ವಿತರಕರಾಗಿ',
+    'blk.img': '50kg ಚೀಲ, ಒಂದು ಟನ್ ಪ್ಯಾಲೆಟ್ ಮತ್ತು ಬಲ್ಕ್ ಟ್ಯಾಂಕರ್ ಚಿತ್ರ',
+    'blk.n1': 'ಹೊಲಿದ ಚೀಲ',
+    'blk.d1': 'ತೇವ ತಾಗದ HDPE, ಬ್ಯಾಚ್ ಟ್ಯಾಗ್ ಜೊತೆ',
+    'blk.n2': 'ಪ್ಯಾಲೆಟ್',
+    'blk.v2': '1 ಟನ್',
+    'blk.d2': '20 ಚೀಲ, ಸುತ್ತಿ ಕಟ್ಟಿದ್ದು',
+    'blk.n3': 'ಬಲ್ಕ್ ಟ್ಯಾಂಕರ್',
+    'blk.v3': '10–16 ಟನ್',
+    'blk.d3': 'ನೇರವಾಗಿ ನಿಮ್ಮ ಸೈಲೋಗೆ ತುಂಬುತ್ತೇವೆ',
+
+    'cmp.h': 'ಮ್ಯಾಶ್ ಅಥವಾ ಪೆಲೆಟ್? ವ್ಯತ್ಯಾಸ ನೋಡಿ.',
+    'cmp.measure': 'ವಿವರ',
+    'cmp.mash': 'ಸಾಮಾನ್ಯ ಮ್ಯಾಶ್',
+    'cmp.cp': 'ಪ್ರೋಟೀನ್, ಕನಿಷ್ಠ',
+    'cmp.tdn': 'ಜೀರ್ಣವಾಗುವ ಪೋಷಕಾಂಶ, ಕನಿಷ್ಠ',
+    'cmp.intake': 'ದಿನಕ್ಕೆ ಎಷ್ಟು ಕೊಡಬೇಕು',
+    'cmp.i1': 'ಒಂದು ರಾಸಿಗೆ 4 ರಿಂದ 6 kg',
+    'cmp.i2': '2 kg, ಜೊತೆಗೆ ಪ್ರತಿ ಲೀಟರ್ ಹಾಲಿಗೆ 400 g (ಎಮ್ಮೆಗೆ 500 g)',
+    'cmp.i3': 'ಕರು ಹಾಕುವ ಮೊದಲು 2 ರಿಂದ 3 kg, ನಂತರ ಹಾಲಿಗೆ ತಕ್ಕಂತೆ ಹೆಚ್ಚಿಸಿ',
+    'cmp.best': 'ಯಾವುದಕ್ಕೆ ಒಳ್ಳೆಯದು',
+    'cmp.b1': 'ಕಡಿಮೆ ಹಾಲಿನ ಮತ್ತು ಹಾಲು ಬತ್ತಿದ ರಾಸುಗಳು',
+    'cmp.b2': 'ದಿನಕ್ಕೆ 10 ಲೀಟರ್ ಅಥವಾ ಹೆಚ್ಚು ಹಾಲು',
+    'cmp.b3': 'ಕರು ಹಾಕುವ 21 ದಿನ ಮೊದಲು, 21 ದಿನ ನಂತರ',
+    'cmp.note': 'ಹೊಸ ಆಹಾರಕ್ಕೆ ನಿಧಾನವಾಗಿ, 7 ರಿಂದ 10 ದಿನಗಳಲ್ಲಿ ಬದಲಿಸಿ. ಶುದ್ಧ ನೀರು ಯಾವಾಗಲೂ ಇರಲಿ.',
+
+    'faq.h': 'ರೈತರು ಮತ್ತು ವಿತರಕರು ಕೇಳುವ ಪ್ರಶ್ನೆಗಳು',
+    'faq.q1': 'ಕನಿಷ್ಠ ಎಷ್ಟು ಆರ್ಡರ್ ಮಾಡಬೇಕು?',
+    'faq.a1': 'ಘಟಕದಿಂದ 1 ಟನ್, ಅಂದರೆ 20 ಚೀಲ. ಕಡಿಮೆ ಚೀಲ ಬೇಕಿದ್ದರೆ ಹತ್ತಿರದ ಡಿಪೋದಲ್ಲಿ ಕೊಳ್ಳಿ. ಟ್ಯಾಂಕರ್‌ಗೆ ಕನಿಷ್ಠ 10 ಟನ್.',
+    'faq.q2': 'ಮೊದಲು ಸ್ಯಾಂಪಲ್ ಸಿಗುತ್ತದೆಯೇ?',
+    'faq.a2': 'ಹೌದು. WhatsApp ನಲ್ಲಿ 5 kg ಸ್ಯಾಂಪಲ್ ಕೇಳಿ. ಆ ಬ್ಯಾಚ್‌ನ ಲ್ಯಾಬ್ ರಿಪೋರ್ಟ್ ಕೂಡ ಜೊತೆಗೆ ಬರುತ್ತದೆ.',
+    'faq.q3': 'ಆಹಾರವನ್ನು ಎಷ್ಟು ದಿನ ಇಡಬಹುದು?',
+    'faq.a3': 'ಚೀಲದ ಮೇಲಿನ ದಿನಾಂಕದಿಂದ ಪೆಲೆಟ್ 90 ದಿನ, ಮ್ಯಾಶ್ 60 ದಿನ ಇಡಬಹುದು. ಚೀಲಗಳನ್ನು ಮರದ ಹಲಗೆಯ ಮೇಲೆ, ಗೋಡೆ ಮತ್ತು ತೇವದಿಂದ ದೂರ ಇಡಿ. ಬೂಷ್ಟು ಕಂಡರೆ ಆ ಆಹಾರ ಕೊಡಬೇಡಿ.',
+    'faq.q4': 'ಸಾಗಣೆ ಖರ್ಚು ಯಾರದು?',
+    'faq.a4': 'ದರ ಘಟಕದ ಗೇಟ್‌ನದು. ನಿಮ್ಮ ಗಾಡಿ ಕಳುಹಿಸಿ, ಅಥವಾ ನಾವೇ ಲಾರಿ ವ್ಯವಸ್ಥೆ ಮಾಡಿ, ಲೋಡ್ ಮಾಡುವ ಮೊದಲೇ ಬಾಡಿಗೆ ಹೇಳುತ್ತೇವೆ.',
+    'faq.q5': 'ವಿತರಕರಿಗೆ ಉದ್ರಿ ಸಿಗುತ್ತದೆಯೇ?',
+    'faq.a5': 'ಮೊದಲ ಎರಡು ಆರ್ಡರ್‌ಗೆ ಮುಂಗಡ ಹಣ ಕೊಡಬೇಕು. ನಂತರ ಒಪ್ಪಿಗೆ ಪಡೆದ ವಿತರಕರಿಗೆ 15 ದಿನ ಉದ್ರಿ ಸಿಗಬಹುದು.',
+
+    'foot.h': 'ನಮ್ಮ ಜೊತೆ ಮಾತನಾಡಿ, ದರ ಕೇಳಿ.',
+    'foot.p': 'ಕರೆ ಮಾಡಿ, WhatsApp ಮಾಡಿ ಅಥವಾ ಫಾರ್ಮ್ ತುಂಬಿ. ನಿಮಗೆ ಯಾವುದು ಸುಲಭವೋ ಅದನ್ನು ಮಾಡಿ.',
+    'foot.brand': 'ಗಡಹಿಂಗ್ಲಜ ತಾಲ್ಲೂಕಿನ ಲಿಂಗನೂರಿನ ನಮ್ಮ ಘಟಕದಲ್ಲಿ ತಯಾರಾಗುವ ಹಸು ಮತ್ತು ಎಮ್ಮೆಗಳ ಆಹಾರ.',
+    'foot.belt': 'ಪೂರೈಕೆ ಇರುವ ಜಿಲ್ಲೆಗಳು',
+    'foot.districts': 'ಕೊಲ್ಹಾಪುರ ಮತ್ತು ಬೆಳಗಾವಿ',
+    'foot.plant': 'ಘಟಕದ ವಿಳಾಸ',
+    'foot.addr': 'ಲಿಂಗನೂರ, ತಾ. ಗಡಹಿಂಗ್ಲಜ\nಜಿ. ಕೊಲ್ಹಾಪುರ',
+    'foot.links': 'ಇತರ ಮಾಹಿತಿ',
+    'foot.l1': 'ಆಹಾರದ ವಿಧಗಳು',
+    'foot.l2': 'ಗುಣಮಟ್ಟ ಲ್ಯಾಬ್',
+    'foot.brochure': 'ಮಾಹಿತಿ ಪತ್ರ (PDF, ಇಂಗ್ಲಿಷ್)',
+    'foot.contact': 'ನೇರ ಸಂಪರ್ಕ',
+    'foot.deskF': 'ರೈತರು ಮತ್ತು ಸ್ಯಾಂಪಲ್‌ಗಾಗಿ',
+    'foot.deskB': 'ಸಗಟು ಮತ್ತು ವಿತರಕರಿಗಾಗಿ',
+    'foot.email': 'ಇಮೇಲ್',
+    'foot.time': 'ಡಿಸ್ಪ್ಯಾಚ್ ಸಮಯ',
+    'foot.hours': 'ಸೋಮ–ಶನಿ: ಬೆಳಿಗ್ಗೆ 7:00 ರಿಂದ ಸಂಜೆ 7:00',
+    'foot.wa': 'WhatsApp ಮಾಡಿ',
+    'foot.maps': 'ದಾರಿ ನೋಡಿ',
+
+    'form.h': 'ಬೇಗ ವಿಚಾರಿಸಿ',
+    'form.name': 'ಹೆಸರು',
+    'form.namePh': 'ನಿಮ್ಮ ಪೂರ್ಣ ಹೆಸರು',
+    'form.nameErr': 'ನಿಮ್ಮ ಹೆಸರು ಬರೆಯಿರಿ.',
+    'form.phone': 'ಮೊಬೈಲ್ ನಂಬರ್',
+    'form.phonePh': '10 ಅಂಕಿಯ ನಂಬರ್',
+    'form.phoneErr': 'ಸರಿಯಾದ 10 ಅಂಕಿಯ ಮೊಬೈಲ್ ನಂಬರ್ ಬರೆಯಿರಿ.',
+    'form.role': 'ನೀವು ಯಾರು?',
+    'form.farmer': 'ರೈತ',
+    'form.owner': 'ಫಾರ್ಮ್ ಮಾಲೀಕ',
+    'form.dist': 'ವಿತರಕ',
+    'form.mt': 'ತಿಂಗಳಿಗೆ ಎಷ್ಟು ಟನ್ ಬೇಕು?',
+    'form.mtPh': 'ಉದಾ. 5',
+    'form.mtHint': '1 ಟನ್ ಅಂದರೆ 50kg ಯ 20 ಚೀಲ',
+    'form.mtErr': 'ಎಷ್ಟು ಟನ್ ಬೇಕು ಬರೆಯಿರಿ, ಉದಾ. 5.',
+    'form.send': 'WhatsApp ನಲ್ಲಿ ಕಳುಹಿಸಿ',
+    'form.sendWeb': 'ಮಾಹಿತಿ ಕಳುಹಿಸಿ',
+    'form.opened': 'WhatsApp ತೆರೆದಿದೆ. ಅಲ್ಲಿ ಸೆಂಡ್ ಒತ್ತಿ.',
+    'form.sent': 'ಮಾಹಿತಿ ಸಿಕ್ಕಿದೆ. ನಾವು {p} ಗೆ ಕರೆ ಮಾಡುತ್ತೇವೆ.',
+    'form.fail': 'ಮಾಹಿತಿ ಕಳುಹಿಸಲು ಆಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ {p} ಗೆ ಕರೆ ಮಾಡಿ.',
+    'form.noNumber': 'ಏನೂ ಕಳುಹಿಸಿಲ್ಲ. ಈ ಪುಟದಲ್ಲಿ ಇನ್ನೂ WhatsApp ನಂಬರ್ ಹಾಕಿಲ್ಲ.',
+
+    'msg.hello': 'ನಮಸ್ಕಾರ Dudhai, ನನಗೆ ಪಶು ಆಹಾರ ಬೇಕು. ದಯವಿಟ್ಟು ದರ ತಿಳಿಸಿ.',
+    'msg.form': 'ನಮಸ್ಕಾರ Dudhai, ನನಗೆ ಪಶು ಆಹಾರದ ದರ ಬೇಕು.\nಹೆಸರು: {name}\nಮೊಬೈಲ್: {phone}\nನಾನು: {role}\nತಿಂಗಳಿಗೆ ಬೇಕಾದದ್ದು: {mt} ಟನ್'
+  }
+};
+
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const digits = s => s.replace(/\D/g, '');
+let lang = document.documentElement.lang;
+const t = (key, vars = {}) => (translations[lang][key] ?? translations.en[key]).replace(/\{(\w+)\}/g, (_, k) => vars[k]);
+const waLink = text => `https://wa.me/${digits(CONFIG.whatsapp)}?text=${encodeURIComponent(text)}`;
+
+/* ---------- Language ---------- */
+const onLang = [];   // functions that redraw text built in code
+function setLang(next, save) {
+  lang = next;
+  document.documentElement.lang = lang;
+  $$('[data-i18n]').forEach(el => el.textContent = t(el.dataset.i18n));
+  $$('[data-i18n-attr]').forEach(el => el.dataset.i18nAttr.split(';').forEach(p => { const [a, k] = p.split(':'); el.setAttribute(a, t(k)); }));
+  $$('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
+  $$('[data-wa]').forEach(a => { a.href = waLink(t('msg.hello')); a.target = '_blank'; a.rel = 'noopener'; });
+  onLang.forEach(f => f());
+  if (save) try { localStorage.setItem('dudhai-lang', lang); } catch {}
+}
+$$('[data-lang]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang, true)));
+
+$$('[data-tel]').forEach(a => { const n = CONFIG[a.dataset.tel]; a.href = 'tel:+' + digits(n); if (!a.childElementCount) a.textContent = n; });
+$('#mail').textContent = CONFIG.email; $('#mail').href = 'mailto:' + CONFIG.email;
+$('#maps').href = CONFIG.maps;
+$('#yr').textContent = new Date().getFullYear();
+
+/* ---------- Mobile menu ---------- */
+{
+  const btn = $('.menu'), links = $('#links');
+  const set = o => { btn.setAttribute('aria-expanded', o); links.classList.toggle('open', o); };
+  btn.addEventListener('click', () => set(btn.getAttribute('aria-expanded') !== 'true'));
+  links.addEventListener('click', e => e.target.closest('a') && set(false));
+  addEventListener('keydown', e => { if (e.key === 'Escape' && links.classList.contains('open')) { set(false); btn.focus(); } });
+}
+
+/* ---------- Ration calculator ----------
+   Rule of thumb: 2 kg a day for upkeep, plus 400 g per litre of milk
+   for cows or 500 g for buffaloes. A bag is 50 kg, a month is 30 days.  */
+let monthMT = 0;
+{
+  const f = $('#calc'), count = $('#count'), milk = $('#milk');
+  const read = el => Math.min(+el.max, Math.max(1, Math.round(+el.value) || 1));
+  const sack = 'M4 2q8 2 16 0l2 5q3 11 0 23-10 2-20 0-3-12 0-23Z';
+  let timer;
+  const run = () => {
+    const buff = f.elements.animal.value === 'buffalo';
+    milk.max = buff ? 20 : 30;
+    const n = read(count), kg = 2 + read(milk) * (buff ? .5 : .4), day = kg * n, bags = day / 50;
+    const monthBags = Math.ceil(day * 30 / 50);
+    monthMT = Math.max(.1, Math.round(day * 30 / 100) / 10);
+    const shown = bags >= 100 ? Math.round(bags).toLocaleString('en-IN') : bags.toFixed(1);
+    $('#o-bags').textContent = shown;
+    $('#o-kg').textContent = kg.toFixed(1) + ' kg';
+    $('#o-month').textContent = t('calc.monthVal', { b: monthBags.toLocaleString('en-IN'), t: monthMT.toFixed(1) });
+    $('#o-note').textContent = t(kg > 8 ? 'calc.split' : 'calc.note');
+    // sacks fill from the bottom; past eight, the rest is written as a number
+    const show = Math.min(8, Math.ceil(bags));
+    $('#o-sacks').innerHTML = Array.from({ length: show }, (_, i) => {
+      const h = 32 * Math.min(1, bags - i);
+      return `<svg viewBox="0 0 24 32"><clipPath id="s${i}"><rect y="${32 - h}" width="24" height="${h}"/></clipPath><path d="${sack}" fill="currentColor" clip-path="url(#s${i})"/><path d="${sack}" fill="none" stroke="currentColor" stroke-width="2"/></svg>`;
+    }).join('') + (bags > 8 ? `<span>+${Math.ceil(bags - 8).toLocaleString('en-IN')}</span>` : '');
+    clearTimeout(timer);
+    timer = setTimeout(() => $('#o-live').textContent = `${shown} ${t('calc.unit')}`, 600);
+  };
+  onLang.push(run);
+  f.addEventListener('input', run);
+  [count, milk].forEach(el => el.addEventListener('change', () => { el.value = read(el); run(); }));
+  f.elements.animal.forEach(r => r.addEventListener('change', () => { milk.value = read(milk); run(); }));
+  $$('[data-step]', f).forEach(b => b.addEventListener('click', () => {
+    const [id, dir] = b.dataset.step.split(':'), el = $('#' + id), v = read(el);
+    const size = id === 'milk' ? 1 : (v + (dir < 0 ? -1 : 0)) >= 100 ? 10 : (v + (dir < 0 ? -1 : 0)) >= 20 ? 5 : 1;
+    el.value = v + dir * size; el.value = read(el); run();
+  }));
+  f.addEventListener('submit', e => {
+    e.preventDefault(); run();
+    $('#f-mt').value = monthMT;
+    if (read(count) >= 100) $('#inquiry [value=owner]').checked = true;
+    $('#inquiry').scrollIntoView();
+    $('#f-name').focus({ preventScroll: true });
+  });
+}
+$$('[data-role]').forEach(a => a.addEventListener('click', () => $(`#inquiry [value=${a.dataset.role}]`).checked = true));
+
+/* ---------- Inquiry form ---------- */
+{
+  const f = $('#inquiry'), out = $('#f-status'), send = $('#f-send');
+  let status = null;
+  const say = (key, vars) => { status = key && [key, vars]; out.textContent = key ? t(key, vars) : ''; };
+  onLang.push(() => status && say(...status));
+  if (CONFIG.formEndpoint) { send.className = 'btn btn-gold'; $('svg', send).remove(); $('span', send).dataset.i18n = 'form.sendWeb'; }
+  const ok = { name: v => v.trim().length > 1, phone: v => /^(91|0)?[6-9]\d{9}$/.test(digits(v)), mt: v => +v > 0 };
+  const check = k => { const el = f.elements[k], good = ok[k](el.value); el.setAttribute('aria-invalid', !good); $('#e-' + k).classList.toggle('on', !good); return good; };
+  Object.keys(ok).forEach(k => f.elements[k].addEventListener('input', () => f.elements[k].getAttribute('aria-invalid') === 'true' && check(k)));
+  f.addEventListener('submit', async e => {
+    e.preventDefault(); say(null);
+    const bad = Object.keys(ok).filter(k => !check(k));
+    if (bad.length) return f.elements[bad[0]].focus();
+    const d = Object.fromEntries(new FormData(f));
+    if (CONFIG.formEndpoint) {
+      send.disabled = true;
+      try {
+        const r = await fetch(CONFIG.formEndpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...d, lang }) });
+        if (!r.ok) throw 0;
+        f.reset(); say('form.sent', { p: d.phone });
+      } catch { say('form.fail', { p: CONFIG.phoneFarmer }); }
+      send.disabled = false; return;
+    }
+    if (/^910*$/.test(digits(CONFIG.whatsapp))) return say('form.noNumber');
+    open(waLink(t('msg.form', { name: d.name.trim(), phone: d.phone, role: t('form.' + d.role), mt: d.mt })), '_blank', 'noopener');
+    say('form.opened');
+  });
+}
+
+setLang(lang);
+
+/* ---------- Product brochure: your PDF if CONFIG.brochure is set, otherwise a one-page English PDF ---------- */
+function brochurePDF() {
+  const E = translations.en, ops = [];
+  const clean = s => s.replace(/[\u2013\u2014]/g, '-').replace(/[^\x20-\x7e]/g, ' ').replace(/[\\()]/g, '\\$&');
+  const ink = '.11 .13 .10 rg', green = '.094 .173 .118 rg', gold = '.851 .541 .110 rg', cream = '.969 .949 .906 rg', jute = '.894 .855 .769 rg';
+  const box = (x, y, w, h, c) => ops.push(`${c} ${x} ${y} ${w} ${h} re f`);
+  const put = (x, y, s, size = 10, bold = 0, c = ink) => ops.push(`${c} BT /F${bold + 1} ${size} Tf ${x} ${y} Td (${clean(s)}) Tj ET`);
+  const wrap = (s, n) => s.split(' ').reduce((a, w) => { const i = a.length - 1, j = (a[i] + ' ' + w).trim(); if (j.length <= n) a[i] = j; else a.push(w); return a; }, ['']);
+  box(0, 702, 595, 140, green); box(0, 696, 595, 6, gold);
+  put(45, 788, 'Dudhai', 32, 1, cream); put(45, 758, E['hero.h1'], 15, 1, cream);
+  put(45, 737, E['hero.cert'], 10.5, 0, cream); put(45, 720, E['hero.pack'], 10.5, 0, cream);
+  let y = 664;
+  put(45, y, 'Our feeds', 16, 1); y -= 24;
+  [['1', '18%'], ['2', '22%'], ['3', '20%']].forEach(([i, p]) => { put(45, y, E['feed.n' + i], 11, 1); put(255, y, p + ' protein', 11, 1); put(345, y, E['feed.d' + i], 9.5); y -= 19; });
+  y -= 18; put(45, y, 'Compare', 16, 1); y -= 14;
+  const X = [45, 160, 285, 425], N = [20, 22, 24, 22];
+  const rows = [['', E['cmp.mash'], E['feed.n2'], E['feed.n3']], ['CP%, at least', '18%', '22%', '20%'], ['TDN%, at least', '62%', '72%', '70%'],
+    [E['cmp.intake'], E['cmp.i1'], E['cmp.i2'], E['cmp.i3']], [E['cmp.best'], E['cmp.b1'], E['cmp.b2'], E['cmp.b3']]];
+  rows.forEach((r, k) => { const c = r.map((s, i) => wrap(s, N[i])), h = Math.max(...c.map(l => l.length)) * 13 + 12;
+    box(X[2] - 8, y - h, 132, h - 2, jute); box(45, y - h, 505, k ? .5 : 1.5, ink);
+    c.forEach((ls, i) => ls.forEach((l, j) => put(X[i], y - 16 - j * 13, l, 10, k && i ? 0 : 1))); y -= h; });
+  y -= 34; put(45, y, 'Testing and supply', 16, 1); y -= 22;
+  ['Every batch is tested before dispatch. Aflatoxin B1 limit 20 ppb, moisture limit 11%.',
+   'Supplied as 50 kg bags, 1 MT pallets of 20 bags, or 10-16 MT bulk tankers.',
+   'Pellets keep for 90 days and mash for 60 days from the date on the bag.',
+   E['cmp.note']].forEach(s => { put(45, y, s); y -= 17; });
+  box(0, 0, 595, 118, green);
+  put(45, 88, E['foot.deskF'] + ': ' + CONFIG.phoneFarmer, 11, 1, cream); put(45, 70, E['foot.deskB'] + ': ' + CONFIG.phoneBulk, 11, 1, cream);
+  put(45, 50, 'WhatsApp: ' + CONFIG.whatsapp + '    Email: ' + CONFIG.email, 10, 0, cream);
+  put(45, 32, E['foot.addr'].replace(/\n/g, ', ') + '    ' + E['foot.hours'], 10, 0, cream);
+  const body = ops.join('\n');
+  const objs = ['<</Type/Catalog/Pages 2 0 R>>', '<</Type/Pages/Kids[3 0 R]/Count 1>>',
+    '<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Contents 4 0 R/Resources<</Font<</F1 5 0 R/F2 6 0 R>>>>>>',
+    `<</Length ${body.length}>>\nstream\n${body}\nendstream`,
+    '<</Type/Font/Subtype/Type1/BaseFont/Helvetica>>', '<</Type/Font/Subtype/Type1/BaseFont/Helvetica-Bold>>'];
+  let pdf = '%PDF-1.4\n'; const at = [];
+  objs.forEach((o, i) => { at.push(pdf.length); pdf += `${i + 1} 0 obj\n${o}\nendobj\n`; });
+  const xref = pdf.length;
+  pdf += `xref\n0 7\n0000000000 65535 f \n${at.map(n => String(n).padStart(10, '0') + ' 00000 n \n').join('')}trailer\n<</Size 7/Root 1 0 R>>\nstartxref\n${xref}\n%%EOF`;
+  return new Blob([pdf], { type: 'application/pdf' });
+}
+{
+  const b = $('#brochure');
+  if (CONFIG.brochure) { b.href = CONFIG.brochure; b.target = '_blank'; b.rel = 'noopener'; }
+  else b.addEventListener('click', e => {
+    e.preventDefault();
+    const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(brochurePDF()), download: 'Dudhai-product-brochure.pdf' });
+    document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  });
+}
+
+/* ---------- Pellets ----------
+   Draws shaded pellets under one light direction. data-heap piles them along
+   the bottom; without it they fill the canvas. To use a photo instead,
+   replace a <canvas data-pellets> with an <img>.                          */
+function pellets(cv) {
+  const box = cv.getBoundingClientRect(); if (!box.width) return;
+  const dpr = Math.min(devicePixelRatio || 1, 2), W = box.width, H = box.height;
+  let s = +cv.dataset.seed; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < 9; i++) rnd();
+  const r = +cv.dataset.pellets * (W < 500 ? .85 : 1), lx = -.62, ly = -.78;
+  cv.width = W * dpr; cv.height = H * dpr;
+  const c = cv.getContext('2d'); c.scale(dpr, dpr);
+  const hsl = (h, sa, l, a = 1) => `hsla(${h},${sa}%,${l}%,${a})`;
+
+  const sprite = ang => {
+    const len = r * (3 + rnd() * 2.6), S = Math.ceil(len + r * 3.2), o = document.createElement('canvas');
+    o.width = o.height = S * dpr; const g = o.getContext('2d'); g.scale(dpr, dpr); g.translate(S / 2, S / 2);
+    const hue = 32 + rnd() * 7, sat = 36 + rnd() * 12, L = 43 + rnd() * 11;
+    const across = -lx * Math.sin(ang) + ly * Math.cos(ang), along = lx * Math.cos(ang) + ly * Math.sin(ang);
+    const end = along > 0 ? 1 : -1, ex = r * .36, hl = len / 2;
+    const body = () => { g.beginPath(); g.ellipse(hl, 0, ex, r, 0, -Math.PI / 2, Math.PI / 2); g.ellipse(-hl, 0, ex, r, 0, Math.PI / 2, Math.PI * 1.5); g.closePath(); };
+    g.save(); g.shadowColor = 'rgba(28,16,4,.75)'; g.shadowBlur = r * .75 * dpr; g.shadowOffsetX = r * .3 * dpr; g.shadowOffsetY = r * .42 * dpr;
+    g.rotate(ang); body(); g.fillStyle = hsl(hue, sat, 24); g.fill(); g.restore();
+    g.rotate(ang); g.save(); body(); g.clip();
+    const p = .5 + .33 * across, grad = g.createLinearGradient(0, -r, 0, r);
+    grad.addColorStop(0, hsl(hue, sat, across < 0 ? L * .78 : L * .34));
+    grad.addColorStop(Math.max(.05, p - .13), hsl(hue + 3, sat, L + 9));
+    grad.addColorStop(p, hsl(hue + 6, sat + 4, L + 17));
+    grad.addColorStop(Math.min(.95, p + .2), hsl(hue, sat, L));
+    grad.addColorStop(1, hsl(hue - 4, sat, across > 0 ? L * .78 : L * .34));
+    g.fillStyle = grad; g.fillRect(-S, -r, 2 * S, 2 * r);
+    // bran flecks and die marks run along the pellet
+    for (let i = 0; i < 95; i++) {
+      const x = (rnd() - .5) * (len + r), y = (rnd() - .5) * 2 * r, lite = rnd() > .55;
+      g.fillStyle = lite ? hsl(hue + 8, 52, 76, .12 + rnd() * .34) : hsl(hue - 8, 45, 16, .1 + rnd() * .28);
+      g.beginPath(); g.ellipse(x, y, r * (.05 + rnd() * .2), r * (.02 + rnd() * .055), (rnd() - .5) * .5, 0, 7); g.fill();
+    }
+    g.strokeStyle = hsl(hue - 8, 45, 15, .4); g.lineWidth = r * .045;
+    for (let i = 0; i < 2; i++) { const x = (rnd() - .5) * len * .8; g.beginPath(); g.moveTo(x, -r); g.quadraticCurveTo(x + r * .4, (rnd() - .5) * r, x + (rnd() - .5) * r * .3, r * (rnd() - .3)); g.stroke(); }
+    g.restore();
+    // broken end face, turned to the light
+    g.save(); g.beginPath(); g.ellipse(end * hl, 0, ex, r * .97, 0, 0, 7); g.clip();
+    const el = L + 3 + Math.abs(along) * 15; g.fillStyle = hsl(hue + 4, sat, el); g.fillRect(-S, -S, 2 * S, 2 * S);
+    for (let i = 0; i < 60; i++) { g.fillStyle = rnd() > .5 ? hsl(44, 58, 82, .4) : hsl(26, 45, 20, .38); g.beginPath(); g.ellipse(end * hl + (rnd() - .5) * 2 * ex, (rnd() - .5) * 2 * r, r * .04 * (1 + rnd() * 2), r * .05 * (1 + rnd() * 2), 0, 0, 7); g.fill(); }
+    g.restore();
+    return { o, S };
+  };
+  const set = Array.from({ length: 40 }, (_, i) => sprite(i / 40 * Math.PI * 2 + rnd() * .15));
+
+  // height of the pile's surface at x (0 = canvas top): low under the copy, high behind the calculator
+  const heap = 'heap' in cv.dataset, ease = v => (v = Math.min(1, Math.max(0, v))) * v * (3 - 2 * v);
+  const top = x => { if (!heap) return -r; const u = x / W, wob = Math.sin(u * 9) * 5 + Math.sin(u * 23 + 1) * 3;
+    return H - (W < 992 ? 150 + 60 * ease(u * 1.4) : 34 + H * .56 * ease((u - .46) / .36) - H * .1 * ease((u - .84) / .2)) + wob; };
+  c.fillStyle = '#2c1e0e'; c.beginPath(); c.moveTo(0, H);
+  for (let x = 0; x <= W + 8; x += 8) c.lineTo(x, top(x) + (heap ? r : 0));
+  c.lineTo(W + 8, H); c.fill(); c.globalCompositeOperation = 'source-over';
+  const n = Math.ceil(W * H / (r * r * (heap ? 3.6 : 7)));
+  for (let layer = 0; layer < 3; layer++) {
+    for (let i = 0; i < n * [1, .9, .7][layer]; i++) {
+      const { o, S } = set[rnd() * 40 | 0];
+      const x = rnd() * (W + 2 * r) - r, y = rnd() * (H + 2 * r) - r;
+      if (y > top(x)) c.drawImage(o, x - S / 2, y - S / 2, S, S);
+    }
+    if (layer < 2) { c.globalCompositeOperation = 'source-atop'; c.fillStyle = 'rgba(30,17,5,.24)'; c.fillRect(0, 0, W, H); c.globalCompositeOperation = 'source-over'; }
+  }
+  // low sun from upper left, shade falling to lower right; only touches drawn pellets
+  c.globalCompositeOperation = 'source-atop';
+  const g = c.createLinearGradient(0, heap ? H * .3 : 0, W * .9, H);
+  g.addColorStop(0, 'rgba(255,214,130,.2)'); g.addColorStop(.5, 'rgba(255,214,130,.03)'); g.addColorStop(1, 'rgba(18,10,2,.5)');
+  c.fillStyle = g; c.fillRect(0, 0, W, H); c.globalCompositeOperation = 'source-over';
+}
+{
+  const all = $$('[data-pellets]');
+  const draw = () => all.forEach(cv => { const b = cv.getBoundingClientRect(), k = Math.round(b.width) + 'x' + Math.round(b.height / 24); if (cv.dataset.drawn !== k) { cv.dataset.drawn = k; pellets(cv); } });
+  draw(); let timer;
+  const later = () => { clearTimeout(timer); timer = setTimeout(draw, 180); };
+  if ('ResizeObserver' in window) { const ro = new ResizeObserver(later); all.forEach(c => ro.observe(c)); } else addEventListener('resize', later);
+}
+</script>
+</body>
+</html>
